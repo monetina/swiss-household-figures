@@ -1,6 +1,7 @@
 {
   "profile": "tabular-data-package",
   "name": "swiss-household-figures",
+  "id": "https://doi.org/10.5281/zenodo.24828638",
   "title": "Swiss household figures 2027",
   "description": "Open data from Monetina (monetina.ch): the Example household budgets 2027, the Deductible break-even 2027, the Pillar 3a tax saving by canton 2026, health insurance premiums by canton, cantonal deadlines and the legal amounts of the 2027 edition, each with its official source. A calculation aid, not advice.",
   "version": "2027",
