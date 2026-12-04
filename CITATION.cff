@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "Swiss household figures 2027"
+abstract: "Open data from Monetina (monetina.ch): Health insurance premiums 2027 by canton; Pillar 3a tax saving 2026 by canton; Example household budgets 2027; Deductible break-even 2027; Tax return deadlines 2026 by canton; Health insurance premium reduction 2027 by canton; Swiss figures 2027. Generated from the site's own data, each figure with its official source. A calculation aid, not advice."
+authors:
+  - family-names: "Bloch"
+    given-names: "Kacper"
+    affiliation: "Monetina"
+    website: "https://monetina.ch/en/about"
+version: "2027"
+date-released: 2026-12-04
+license: CC-BY-4.0
+url: "https://monetina.ch"
+contact:
+  - name: "Monetina"
+    email: "hallo@monetina.ch"
+keywords:
+  - "Switzerland"
+  - "personal finance"
+  - "cost of living"
+  - "health insurance"
+  - "pillar 3a"
+  - "tax"
+  - "canton"

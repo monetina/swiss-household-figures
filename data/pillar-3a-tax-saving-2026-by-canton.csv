@@ -1,0 +1,313 @@
+Canton,Code,Municipality,Status,Gross salary (CHF),Pillar 3a payment (CHF),Tax without 3a (CHF),Tax with 3a (CHF),Saving (CHF),Rate (%),Rank
+Zurich,ZH,Zurich,single,60000,7373,4633,3420,1213,16.45,21
+Zurich,ZH,Zurich,single,80000,7373,7921,6434,1487,20.17,18
+Zurich,ZH,Zurich,single,100000,7373,11824,9964,1860,25.23,14
+Zurich,ZH,Zurich,single,125000,7373,17460,15547,1913,25.95,14
+Zurich,ZH,Zurich,single,150000,7373,23902,21667,2235,30.31,12
+Zurich,ZH,Zurich,single,200000,7373,39018,36462,2556,34.67,11
+Zurich,ZH,Zurich,"married, one income",60000,7373,2649,1783,866,11.75,17
+Zurich,ZH,Zurich,"married, one income",80000,7373,5119,4002,1117,15.15,22
+Zurich,ZH,Zurich,"married, one income",100000,7373,8221,6895,1326,17.98,17
+Zurich,ZH,Zurich,"married, one income",125000,7373,12572,10953,1619,21.96,17
+Zurich,ZH,Zurich,"married, one income",150000,7373,17582,15837,1745,23.67,17
+Zurich,ZH,Zurich,"married, one income",200000,7373,31004,28616,2388,32.39,14
+Bern,BE,Bern,single,60000,7373,7652,6000,1652,22.41,8
+Bern,BE,Bern,single,80000,7373,11666,9977,1689,22.91,12
+Bern,BE,Bern,single,100000,7373,16366,14242,2124,28.81,9
+Bern,BE,Bern,single,125000,7373,23035,20699,2336,31.68,7
+Bern,BE,Bern,single,150000,7373,30468,27923,2545,34.52,7
+Bern,BE,Bern,single,200000,7373,47217,44457,2760,37.43,8
+Bern,BE,Bern,"married, one income",60000,7373,5255,3736,1519,20.60,2
+Bern,BE,Bern,"married, one income",80000,7373,8567,7130,1437,19.49,8
+Bern,BE,Bern,"married, one income",100000,7373,12317,10668,1649,22.37,10
+Bern,BE,Bern,"married, one income",125000,7373,17666,15689,1977,26.81,7
+Bern,BE,Bern,"married, one income",150000,7373,23745,21618,2127,28.85,9
+Bern,BE,Bern,"married, one income",200000,7373,39639,36772,2867,38.89,4
+Lucerne,LU,Lucerne,single,60000,7373,5149,3745,1404,19.04,16
+Lucerne,LU,Lucerne,single,80000,7373,8196,6902,1294,17.55,21
+Lucerne,LU,Lucerne,single,100000,7373,11485,9972,1513,20.52,21
+Lucerne,LU,Lucerne,single,125000,7373,16084,14523,1561,21.17,21
+Lucerne,LU,Lucerne,single,150000,7373,21248,19471,1777,24.10,21
+Lucerne,LU,Lucerne,single,200000,7373,32995,31001,1994,27.04,20
+Lucerne,LU,Lucerne,"married, one income",60000,7373,2238,1068,1170,15.87,7
+Lucerne,LU,Lucerne,"married, one income",80000,7373,5126,3863,1263,17.13,14
+Lucerne,LU,Lucerne,"married, one income",100000,7373,8201,6899,1302,17.66,18
+Lucerne,LU,Lucerne,"married, one income",125000,7373,12052,10655,1397,18.95,21
+Lucerne,LU,Lucerne,"married, one income",150000,7373,16491,14939,1552,21.05,21
+Lucerne,LU,Lucerne,"married, one income",200000,7373,28406,26198,2208,29.95,20
+Uri,UR,Altdorf,single,60000,7373,5276,4070,1206,16.36,22
+Uri,UR,Altdorf,single,80000,7373,8193,6951,1242,16.85,22
+Uri,UR,Altdorf,single,100000,7373,11375,9902,1473,19.98,22
+Uri,UR,Altdorf,single,125000,7373,15825,14316,1509,20.47,22
+Uri,UR,Altdorf,single,150000,7373,20719,19048,1671,22.66,22
+Uri,UR,Altdorf,single,200000,7373,31768,29933,1835,24.89,22
+Uri,UR,Altdorf,"married, one income",60000,7373,3157,2062,1095,14.85,10
+Uri,UR,Altdorf,"married, one income",80000,7373,5869,4682,1187,16.10,19
+Uri,UR,Altdorf,"married, one income",100000,7373,8785,7533,1252,16.98,20
+Uri,UR,Altdorf,"married, one income",125000,7373,12743,11352,1391,18.87,22
+Uri,UR,Altdorf,"married, one income",150000,7373,17040,15541,1499,20.33,22
+Uri,UR,Altdorf,"married, one income",200000,7373,28078,26095,1983,26.90,22
+Schwyz,SZ,Schwyz,single,60000,7373,3122,2251,871,11.81,25
+Schwyz,SZ,Schwyz,single,80000,7373,5378,4412,966,13.10,25
+Schwyz,SZ,Schwyz,single,100000,7373,8115,6839,1276,17.31,25
+Schwyz,SZ,Schwyz,single,125000,7373,12044,10743,1301,17.65,25
+Schwyz,SZ,Schwyz,single,150000,7373,16419,14945,1474,19.99,26
+Schwyz,SZ,Schwyz,single,200000,7373,26222,24586,1636,22.19,26
+Schwyz,SZ,Schwyz,"married, one income",60000,7373,916,324,592,8.03,25
+Schwyz,SZ,Schwyz,"married, one income",80000,7373,2936,1998,938,12.72,25
+Schwyz,SZ,Schwyz,"married, one income",100000,7373,5386,4389,997,13.52,25
+Schwyz,SZ,Schwyz,"married, one income",125000,7373,8484,7389,1095,14.85,25
+Schwyz,SZ,Schwyz,"married, one income",150000,7373,12058,10809,1249,16.94,25
+Schwyz,SZ,Schwyz,"married, one income",200000,7373,21807,20022,1785,24.21,25
+Obwalden,OW,Sarnen,single,60000,7373,5594,4371,1223,16.59,20
+Obwalden,OW,Sarnen,single,80000,7373,8329,7162,1167,15.83,23
+Obwalden,OW,Sarnen,single,100000,7373,11325,9938,1387,18.81,24
+Obwalden,OW,Sarnen,single,125000,7373,15555,14118,1437,19.49,24
+Obwalden,OW,Sarnen,single,150000,7373,20218,18620,1598,21.67,25
+Obwalden,OW,Sarnen,single,200000,7373,30789,29028,1761,23.88,24
+Obwalden,OW,Sarnen,"married, one income",60000,7373,3551,2633,918,12.45,16
+Obwalden,OW,Sarnen,"married, one income",80000,7373,6275,5072,1203,16.32,17
+Obwalden,OW,Sarnen,"married, one income",100000,7373,9121,7955,1166,15.81,22
+Obwalden,OW,Sarnen,"married, one income",125000,7373,12856,11539,1317,17.86,23
+Obwalden,OW,Sarnen,"married, one income",150000,7373,16922,15497,1425,19.33,24
+Obwalden,OW,Sarnen,"married, one income",200000,7373,27484,25574,1910,25.91,24
+Nidwalden,NW,Stans,single,60000,7373,4977,3726,1251,16.97,19
+Nidwalden,NW,Stans,single,80000,7373,7955,6648,1307,17.73,20
+Nidwalden,NW,Stans,single,100000,7373,11275,9725,1550,21.02,20
+Nidwalden,NW,Stans,single,125000,7373,15988,14377,1611,21.85,20
+Nidwalden,NW,Stans,single,150000,7373,21203,19376,1827,24.78,20
+Nidwalden,NW,Stans,single,200000,7373,33095,31213,1882,25.53,21
+Nidwalden,NW,Stans,"married, one income",60000,7373,2314,1310,1004,13.62,14
+Nidwalden,NW,Stans,"married, one income",80000,7373,4942,3748,1194,16.19,18
+Nidwalden,NW,Stans,"married, one income",100000,7373,7910,6623,1287,17.46,19
+Nidwalden,NW,Stans,"married, one income",125000,7373,11968,10507,1461,19.82,19
+Nidwalden,NW,Stans,"married, one income",150000,7373,16424,14844,1580,21.43,20
+Nidwalden,NW,Stans,"married, one income",200000,7373,27986,25886,2100,28.48,21
+Glarus,GL,Glarus,single,60000,7373,5629,4282,1347,18.27,18
+Glarus,GL,Glarus,single,80000,7373,9232,7672,1560,21.16,15
+Glarus,GL,Glarus,single,100000,7373,13141,11367,1774,24.06,17
+Glarus,GL,Glarus,single,125000,7373,18556,16698,1858,25.20,18
+Glarus,GL,Glarus,single,150000,7373,24640,22559,2081,28.22,17
+Glarus,GL,Glarus,single,200000,7373,38513,36136,2377,32.24,14
+Glarus,GL,Glarus,"married, one income",60000,7373,3302,2251,1051,14.25,12
+Glarus,GL,Glarus,"married, one income",80000,7373,6183,4861,1322,17.93,11
+Glarus,GL,Glarus,"married, one income",100000,7373,9410,8032,1378,18.69,15
+Glarus,GL,Glarus,"married, one income",125000,7373,14129,12426,1703,23.10,14
+Glarus,GL,Glarus,"married, one income",150000,7373,19361,17539,1822,24.71,15
+Glarus,GL,Glarus,"married, one income",200000,7373,32341,30036,2305,31.26,17
+Zug,ZG,Zug,single,60000,7373,1736,1135,601,8.15,26
+Zug,ZG,Zug,single,80000,7373,3339,2597,742,10.06,26
+Zug,ZG,Zug,single,100000,7373,5321,4296,1025,13.90,26
+Zug,ZG,Zug,single,125000,7373,8635,7376,1259,17.08,26
+Zug,ZG,Zug,single,150000,7373,12833,11233,1600,21.70,24
+Zug,ZG,Zug,single,200000,7373,23033,21365,1668,22.62,25
+Zug,ZG,Zug,"married, one income",60000,7373,487,184,303,4.11,26
+Zug,ZG,Zug,"married, one income",80000,7373,1447,966,481,6.52,26
+Zug,ZG,Zug,"married, one income",100000,7373,2732,2132,600,8.14,26
+Zug,ZG,Zug,"married, one income",125000,7373,4804,4007,797,10.81,26
+Zug,ZG,Zug,"married, one income",150000,7373,7490,6483,1007,13.66,26
+Zug,ZG,Zug,"married, one income",200000,7373,15591,14004,1587,21.52,26
+Fribourg,FR,Fribourg,single,60000,7373,7079,5313,1766,23.95,6
+Fribourg,FR,Fribourg,single,80000,7373,11433,9504,1929,26.16,4
+Fribourg,FR,Fribourg,single,100000,7373,16432,14208,2224,30.16,5
+Fribourg,FR,Fribourg,single,125000,7373,23166,20814,2352,31.90,6
+Fribourg,FR,Fribourg,single,150000,7373,30779,28147,2632,35.70,5
+Fribourg,FR,Fribourg,single,200000,7373,48661,45706,2955,40.08,4
+Fribourg,FR,Fribourg,"married, one income",60000,7373,3598,2360,1238,16.79,4
+Fribourg,FR,Fribourg,"married, one income",80000,7373,6907,5444,1463,19.84,7
+Fribourg,FR,Fribourg,"married, one income",100000,7373,10597,8955,1642,22.27,11
+Fribourg,FR,Fribourg,"married, one income",125000,7373,16193,14211,1982,26.88,6
+Fribourg,FR,Fribourg,"married, one income",150000,7373,22198,20050,2148,29.13,7
+Fribourg,FR,Fribourg,"married, one income",200000,7373,37899,35234,2665,36.15,8
+Solothurn,SO,Solothurn,single,60000,7373,7011,5233,1778,24.12,5
+Solothurn,SO,Solothurn,single,80000,7373,11407,9515,1892,25.66,6
+Solothurn,SO,Solothurn,single,100000,7373,16113,13988,2125,28.82,8
+Solothurn,SO,Solothurn,single,125000,7373,22594,20324,2270,30.79,9
+Solothurn,SO,Solothurn,single,150000,7373,29887,27404,2483,33.68,10
+Solothurn,SO,Solothurn,single,200000,7373,45948,43303,2645,35.87,10
+Solothurn,SO,Solothurn,"married, one income",60000,7373,2933,1758,1175,15.94,6
+Solothurn,SO,Solothurn,"married, one income",80000,7373,6685,5006,1679,22.77,4
+Solothurn,SO,Solothurn,"married, one income",100000,7373,10811,9009,1802,24.44,2
+Solothurn,SO,Solothurn,"married, one income",125000,7373,16455,14494,1961,26.60,8
+Solothurn,SO,Solothurn,"married, one income",150000,7373,22655,20504,2151,29.17,6
+Solothurn,SO,Solothurn,"married, one income",200000,7373,37721,35087,2634,35.72,10
+Basel-Stadt,BS,Basel,single,60000,7373,5935,4195,1740,23.60,7
+Basel-Stadt,BS,Basel,single,80000,7373,10126,8372,1754,23.79,11
+Basel-Stadt,BS,Basel,single,100000,7373,14659,12652,2007,27.22,12
+Basel-Stadt,BS,Basel,single,125000,7373,20802,18779,2023,27.44,12
+Basel-Stadt,BS,Basel,single,150000,7373,27400,25195,2205,29.91,14
+Basel-Stadt,BS,Basel,single,200000,7373,41711,39343,2368,32.12,15
+Basel-Stadt,BS,Basel,"married, one income",60000,7373,916,86,830,11.26,19
+Basel-Stadt,BS,Basel,"married, one income",80000,7373,4904,3205,1699,23.04,3
+Basel-Stadt,BS,Basel,"married, one income",100000,7373,9171,7385,1786,24.22,3
+Basel-Stadt,BS,Basel,"married, one income",125000,7373,14820,12919,1901,25.78,9
+Basel-Stadt,BS,Basel,"married, one income",150000,7373,20823,18791,2032,27.56,11
+Basel-Stadt,BS,Basel,"married, one income",200000,7373,35124,32608,2516,34.12,12
+Basel-Landschaft,BL,Liestal,single,60000,7373,6569,4728,1841,24.97,3
+Basel-Landschaft,BL,Liestal,single,80000,7373,11314,9274,2040,27.67,2
+Basel-Landschaft,BL,Liestal,single,100000,7373,16719,14320,2399,32.54,1
+Basel-Landschaft,BL,Liestal,single,125000,7373,24337,21777,2560,34.72,1
+Basel-Landschaft,BL,Liestal,single,150000,7373,32631,29864,2767,37.53,2
+Basel-Landschaft,BL,Liestal,single,200000,7373,50600,47631,2969,40.27,3
+Basel-Landschaft,BL,Liestal,"married, one income",60000,7373,2148,1180,968,13.13,15
+Basel-Landschaft,BL,Liestal,"married, one income",80000,7373,5202,3786,1416,19.21,9
+Basel-Landschaft,BL,Liestal,"married, one income",100000,7373,9214,7463,1751,23.75,4
+Basel-Landschaft,BL,Liestal,"married, one income",125000,7373,15192,13125,2067,28.03,3
+Basel-Landschaft,BL,Liestal,"married, one income",150000,7373,21851,19573,2278,30.90,3
+Basel-Landschaft,BL,Liestal,"married, one income",200000,7373,38316,35392,2924,39.66,3
+Schaffhausen,SH,Schaffhausen,single,60000,7373,4568,3389,1179,15.99,23
+Schaffhausen,SH,Schaffhausen,single,80000,7373,7711,6331,1380,18.72,19
+Schaffhausen,SH,Schaffhausen,single,100000,7373,11475,9727,1748,23.71,18
+Schaffhausen,SH,Schaffhausen,single,125000,7373,16709,14944,1765,23.94,19
+Schaffhausen,SH,Schaffhausen,single,150000,7373,22396,20468,1928,26.15,19
+Schaffhausen,SH,Schaffhausen,single,200000,7373,35604,33398,2206,29.92,19
+Schaffhausen,SH,Schaffhausen,"married, one income",60000,7373,2141,1347,794,10.77,20
+Schaffhausen,SH,Schaffhausen,"married, one income",80000,7373,4550,3425,1125,15.26,21
+Schaffhausen,SH,Schaffhausen,"married, one income",100000,7373,7151,5994,1157,15.69,23
+Schaffhausen,SH,Schaffhausen,"married, one income",125000,7373,11142,9712,1430,19.40,20
+Schaffhausen,SH,Schaffhausen,"married, one income",150000,7373,15777,14122,1655,22.45,19
+Schaffhausen,SH,Schaffhausen,"married, one income",200000,7373,28334,26077,2257,30.61,19
+Appenzell Ausserrhoden,AR,Herisau,single,60000,7373,6272,4773,1499,20.33,12
+Appenzell Ausserrhoden,AR,Herisau,single,80000,7373,10076,8452,1624,22.03,13
+Appenzell Ausserrhoden,AR,Herisau,single,100000,7373,14373,12442,1931,26.19,13
+Appenzell Ausserrhoden,AR,Herisau,single,125000,7373,20422,18420,2002,27.15,13
+Appenzell Ausserrhoden,AR,Herisau,single,150000,7373,26989,24774,2215,30.04,13
+Appenzell Ausserrhoden,AR,Herisau,single,200000,7373,41510,39107,2403,32.59,13
+Appenzell Ausserrhoden,AR,Herisau,"married, one income",60000,7373,3557,2443,1114,15.11,9
+Appenzell Ausserrhoden,AR,Herisau,"married, one income",80000,7373,6588,5232,1356,18.39,10
+Appenzell Ausserrhoden,AR,Herisau,"married, one income",100000,7373,10328,8727,1601,21.71,12
+Appenzell Ausserrhoden,AR,Herisau,"married, one income",125000,7373,15648,13821,1827,24.78,11
+Appenzell Ausserrhoden,AR,Herisau,"married, one income",150000,7373,21510,19498,2012,27.29,12
+Appenzell Ausserrhoden,AR,Herisau,"married, one income",200000,7373,35682,33187,2495,33.84,13
+Appenzell Innerrhoden,AI,Appenzell,single,60000,7373,4539,3398,1141,15.48,24
+Appenzell Innerrhoden,AI,Appenzell,single,80000,7373,7192,6028,1164,15.79,24
+Appenzell Innerrhoden,AI,Appenzell,single,100000,7373,10294,8829,1465,19.87,23
+Appenzell Innerrhoden,AI,Appenzell,single,125000,7373,14797,13310,1487,20.17,23
+Appenzell Innerrhoden,AI,Appenzell,single,150000,7373,19749,18086,1663,22.56,23
+Appenzell Innerrhoden,AI,Appenzell,single,200000,7373,30478,28707,1771,24.02,23
+Appenzell Innerrhoden,AI,Appenzell,"married, one income",60000,7373,2326,1568,758,10.28,22
+Appenzell Innerrhoden,AI,Appenzell,"married, one income",80000,7373,4483,3468,1015,13.77,24
+Appenzell Innerrhoden,AI,Appenzell,"married, one income",100000,7373,7128,5996,1132,15.35,24
+Appenzell Innerrhoden,AI,Appenzell,"married, one income",125000,7373,10958,9641,1317,17.86,23
+Appenzell Innerrhoden,AI,Appenzell,"married, one income",150000,7373,15138,13704,1434,19.45,23
+Appenzell Innerrhoden,AI,Appenzell,"married, one income",200000,7373,25918,23943,1975,26.79,23
+St. Gallen,SG,St. Gallen,single,60000,7373,6282,4657,1625,22.04,10
+St. Gallen,SG,St. Gallen,single,80000,7373,10365,8559,1806,24.49,9
+St. Gallen,SG,St. Gallen,single,100000,7373,15139,13032,2107,28.58,11
+St. Gallen,SG,St. Gallen,single,125000,7373,21624,19467,2157,29.26,11
+St. Gallen,SG,St. Gallen,single,150000,7373,28637,26296,2341,31.75,11
+St. Gallen,SG,St. Gallen,single,200000,7373,43788,41284,2504,33.96,12
+St. Gallen,SG,St. Gallen,"married, one income",60000,7373,2930,1777,1153,15.64,8
+St. Gallen,SG,St. Gallen,"married, one income",80000,7373,5788,4550,1238,16.79,15
+St. Gallen,SG,St. Gallen,"married, one income",100000,7373,9535,7864,1671,22.66,8
+St. Gallen,SG,St. Gallen,"married, one income",125000,7373,14835,13038,1797,24.37,12
+St. Gallen,SG,St. Gallen,"married, one income",150000,7373,20614,18562,2052,27.83,10
+St. Gallen,SG,St. Gallen,"married, one income",200000,7373,35535,32919,2616,35.48,11
+Graubünden,GR,Chur,single,60000,7373,4633,3160,1473,19.98,14
+Graubünden,GR,Chur,single,80000,7373,8398,6810,1588,21.54,14
+Graubünden,GR,Chur,single,100000,7373,12575,10715,1860,25.23,14
+Graubünden,GR,Chur,single,125000,7373,18322,16413,1909,25.89,15
+Graubünden,GR,Chur,single,150000,7373,24675,22537,2138,29.00,15
+Graubünden,GR,Chur,single,200000,7373,38602,36302,2300,31.19,16
+Graubünden,GR,Chur,"married, one income",60000,7373,980,199,781,10.59,21
+Graubünden,GR,Chur,"married, one income",80000,7373,3725,2492,1233,16.72,16
+Graubünden,GR,Chur,"married, one income",100000,7373,7079,5637,1442,19.56,14
+Graubünden,GR,Chur,"married, one income",125000,7373,12086,10350,1736,23.55,13
+Graubünden,GR,Chur,"married, one income",150000,7373,17525,15681,1844,25.01,14
+Graubünden,GR,Chur,"married, one income",200000,7373,30935,28564,2371,32.16,15
+Aargau,AG,Aarau,single,60000,7373,4901,3550,1351,18.32,17
+Aargau,AG,Aarau,single,80000,7373,8354,6855,1499,20.33,17
+Aargau,AG,Aarau,single,100000,7373,12312,10479,1833,24.86,16
+Aargau,AG,Aarau,single,125000,7373,17873,15985,1888,25.61,16
+Aargau,AG,Aarau,single,150000,7373,24033,21910,2123,28.79,16
+Aargau,AG,Aarau,single,200000,7373,37843,35556,2287,31.02,18
+Aargau,AG,Aarau,"married, one income",60000,7373,2166,1431,735,9.97,23
+Aargau,AG,Aarau,"married, one income",80000,7373,4412,3361,1051,14.25,23
+Aargau,AG,Aarau,"married, one income",100000,7373,7256,6006,1250,16.95,21
+Aargau,AG,Aarau,"married, one income",125000,7373,11590,10042,1548,21.00,18
+Aargau,AG,Aarau,"married, one income",150000,7373,16539,14810,1729,23.45,18
+Aargau,AG,Aarau,"married, one income",200000,7373,29586,27225,2361,32.02,16
+Thurgau,TG,Frauenfeld,single,60000,7373,5642,4156,1486,20.15,13
+Thurgau,TG,Frauenfeld,single,80000,7373,9212,7691,1521,20.63,16
+Thurgau,TG,Frauenfeld,single,100000,7373,13028,11293,1735,23.53,19
+Thurgau,TG,Frauenfeld,single,125000,7373,18559,16677,1882,25.53,17
+Thurgau,TG,Frauenfeld,single,150000,7373,24537,22493,2044,27.72,18
+Thurgau,TG,Frauenfeld,single,200000,7373,38034,35734,2300,31.19,16
+Thurgau,TG,Frauenfeld,"married, one income",60000,7373,2163,1080,1083,14.69,11
+Thurgau,TG,Frauenfeld,"married, one income",80000,7373,5083,3801,1282,17.39,13
+Thurgau,TG,Frauenfeld,"married, one income",100000,7373,8359,6879,1480,20.07,13
+Thurgau,TG,Frauenfeld,"married, one income",125000,7373,13136,11467,1669,22.64,15
+Thurgau,TG,Frauenfeld,"married, one income",150000,7373,18245,16466,1779,24.13,16
+Thurgau,TG,Frauenfeld,"married, one income",200000,7373,30986,28721,2265,30.72,18
+Ticino,TI,Bellinzona,single,60000,7373,5333,3706,1627,22.07,9
+Ticino,TI,Bellinzona,single,80000,7373,9591,7713,1878,25.47,8
+Ticino,TI,Bellinzona,single,100000,7373,14406,12297,2109,28.60,10
+Ticino,TI,Bellinzona,single,125000,7373,21069,18799,2270,30.79,9
+Ticino,TI,Bellinzona,single,150000,7373,28480,25986,2494,33.83,9
+Ticino,TI,Bellinzona,single,200000,7373,44726,42069,2657,36.04,9
+Ticino,TI,Bellinzona,"married, one income",60000,7373,1720,1086,634,8.60,24
+Ticino,TI,Bellinzona,"married, one income",80000,7373,4478,3190,1288,17.47,12
+Ticino,TI,Bellinzona,"married, one income",100000,7373,8417,6740,1677,22.75,7
+Ticino,TI,Bellinzona,"married, one income",125000,7373,14365,12191,2174,29.49,1
+Ticino,TI,Bellinzona,"married, one income",150000,7373,21133,18850,2283,30.96,2
+Ticino,TI,Bellinzona,"married, one income",200000,7373,36903,34098,2805,38.04,7
+Vaud,VD,Lausanne,single,60000,7373,6960,4429,2531,34.33,1
+Vaud,VD,Lausanne,single,80000,7373,11839,9949,1890,25.63,7
+Vaud,VD,Lausanne,single,100000,7373,16721,14430,2291,31.07,3
+Vaud,VD,Lausanne,single,125000,7373,23839,21346,2493,33.81,4
+Vaud,VD,Lausanne,single,150000,7373,31819,29109,2710,36.76,4
+Vaud,VD,Lausanne,single,200000,7373,49941,46903,3038,41.20,1
+Vaud,VD,Lausanne,"married, one income",60000,7373,2220,738,1482,20.10,3
+Vaud,VD,Lausanne,"married, one income",80000,7373,7400,4982,2418,32.80,1
+Vaud,VD,Lausanne,"married, one income",100000,7373,12074,10418,1656,22.46,9
+Vaud,VD,Lausanne,"married, one income",125000,7373,17447,15576,1871,25.38,10
+Vaud,VD,Lausanne,"married, one income",150000,7373,23540,21392,2148,29.13,7
+Vaud,VD,Lausanne,"married, one income",200000,7373,39654,36794,2860,38.79,5
+Valais,VS,Sion,single,60000,7373,5514,4108,1406,19.07,15
+Valais,VS,Sion,single,80000,7373,9463,7707,1756,23.82,10
+Valais,VS,Sion,single,100000,7373,14233,12014,2219,30.10,6
+Valais,VS,Sion,single,125000,7373,21321,18787,2534,34.37,2
+Valais,VS,Sion,single,150000,7373,29676,26782,2894,39.25,1
+Valais,VS,Sion,single,200000,7373,49258,46429,2829,38.37,5
+Valais,VS,Sion,"married, one income",60000,7373,3058,2009,1049,14.23,13
+Valais,VS,Sion,"married, one income",80000,7373,5505,4358,1147,15.56,20
+Valais,VS,Sion,"married, one income",100000,7373,8524,7178,1346,18.26,16
+Valais,VS,Sion,"married, one income",125000,7373,13048,11400,1648,22.35,16
+Valais,VS,Sion,"married, one income",150000,7373,18487,16544,1943,26.35,13
+Valais,VS,Sion,"married, one income",200000,7373,36602,33574,3028,41.07,1
+Neuchâtel,NE,Neuchâtel,single,60000,7373,8146,6212,1934,26.23,2
+Neuchâtel,NE,Neuchâtel,single,80000,7373,12866,10823,2043,27.71,1
+Neuchâtel,NE,Neuchâtel,single,100000,7373,18071,15718,2353,31.91,2
+Neuchâtel,NE,Neuchâtel,single,125000,7373,25396,22881,2515,34.11,3
+Neuchâtel,NE,Neuchâtel,single,150000,7373,33414,30648,2766,37.52,3
+Neuchâtel,NE,Neuchâtel,single,200000,7373,51486,48471,3015,40.89,2
+Neuchâtel,NE,Neuchâtel,"married, one income",60000,7373,3612,1949,1663,22.56,1
+Neuchâtel,NE,Neuchâtel,"married, one income",80000,7373,8332,6367,1965,26.65,2
+Neuchâtel,NE,Neuchâtel,"married, one income",100000,7373,12726,10845,1881,25.51,1
+Neuchâtel,NE,Neuchâtel,"married, one income",125000,7373,18727,16619,2108,28.59,2
+Neuchâtel,NE,Neuchâtel,"married, one income",150000,7373,25298,22978,2320,31.47,1
+Neuchâtel,NE,Neuchâtel,"married, one income",200000,7373,41768,38832,2936,39.82,2
+Geneva,GE,Geneva,single,60000,7373,5875,4054,1821,24.70,4
+Geneva,GE,Geneva,single,80000,7373,10428,8492,1936,26.26,3
+Geneva,GE,Geneva,single,100000,7373,15459,13192,2267,30.75,4
+Geneva,GE,Geneva,single,125000,7373,22512,20176,2336,31.68,7
+Geneva,GE,Geneva,single,150000,7373,30018,27509,2509,34.03,8
+Geneva,GE,Geneva,single,200000,7373,46837,44047,2790,37.84,6
+Geneva,GE,Geneva,"married, one income",60000,7373,944,86,858,11.64,18
+Geneva,GE,Geneva,"married, one income",80000,7373,4061,2565,1496,20.29,6
+Geneva,GE,Geneva,"married, one income",100000,7373,8069,6369,1700,23.06,5
+Geneva,GE,Geneva,"married, one income",125000,7373,14022,11959,2063,27.98,4
+Geneva,GE,Geneva,"married, one income",150000,7373,20523,18330,2193,29.74,4
+Geneva,GE,Geneva,"married, one income",200000,7373,36102,33294,2808,38.08,6
+Jura,JU,Delémont,single,60000,7373,6223,4621,1602,21.73,11
+Jura,JU,Delémont,single,80000,7373,10588,8666,1922,26.07,5
+Jura,JU,Delémont,single,100000,7373,15533,13355,2178,29.54,7
+Jura,JU,Delémont,single,125000,7373,22504,20088,2416,32.77,5
+Jura,JU,Delémont,single,150000,7373,30318,27713,2605,35.33,6
+Jura,JU,Delémont,single,200000,7373,47092,44324,2768,37.54,7
+Jura,JU,Delémont,"married, one income",60000,7373,3070,1856,1214,16.47,5
+Jura,JU,Delémont,"married, one income",80000,7373,6406,4810,1596,21.65,5
+Jura,JU,Delémont,"married, one income",100000,7373,10420,8739,1681,22.80,6
+Jura,JU,Delémont,"married, one income",125000,7373,15936,13952,1984,26.91,5
+Jura,JU,Delémont,"married, one income",150000,7373,22312,20157,2155,29.23,5
+Jura,JU,Delémont,"married, one income",200000,7373,37371,34732,2639,35.79,9

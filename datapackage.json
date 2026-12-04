@@ -1,0 +1,1057 @@
+{
+  "profile": "tabular-data-package",
+  "name": "swiss-household-figures",
+  "title": "Swiss household figures 2027",
+  "description": "Open data from Monetina (monetina.ch): the Example household budgets 2027, the Deductible break-even 2027, the Pillar 3a tax saving by canton 2026, health insurance premiums by canton, cantonal deadlines and the legal amounts of the 2027 edition, each with its official source. A calculation aid, not advice.",
+  "version": "2027",
+  "created": "2026-12-04T00:00:00Z",
+  "homepage": "https://monetina.ch",
+  "keywords": [
+    "Switzerland",
+    "personal finance",
+    "cost of living",
+    "budget",
+    "health insurance",
+    "premiums",
+    "deductible",
+    "pillar 3a",
+    "tax",
+    "canton",
+    "open data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Kacper Bloch",
+      "role": "author",
+      "organization": "Monetina",
+      "path": "https://monetina.ch/en/about"
+    },
+    {
+      "title": "Monetina",
+      "role": "publisher",
+      "email": "hallo@monetina.ch",
+      "path": "https://monetina.ch"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FOPH: health insurance premiums 2027 (press release of 29.09.2026 with annex of average premiums by canton; German)",
+      "path": "https://www.bag.admin.ch/de/newnsb/BfuGvedj0OOX"
+    },
+    {
+      "title": "FOPH: average cantonal premiums 2026/2027 by age group (PDF, DE/FR/IT)",
+      "path": "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2026/09/29/f21880a8-516b-414a-8044-15f6e1c84c18.pdf"
+    },
+    {
+      "title": "FTA: income and wealth tax calculator (federal, cantonal, communal, church; choose the language in the app)",
+      "path": "https://swisstaxcalculator.estv.admin.ch/#/calculator/income-wealth-tax"
+    },
+    {
+      "title": "FTA: maximum pillar 3a deductions (direct federal tax)",
+      "path": "https://www.estv.admin.ch/de/zinssaetze-hoechstabzuege-saeule-3a-direkte-bundessteuer"
+    },
+    {
+      "title": "FSIO: maximum pillar 3a deductions for tax year 2027 (German)",
+      "path": "https://www.bsv.admin.ch/de/newnsb/6ck3kzVxBNQ4"
+    },
+    {
+      "title": "Radio and Television Ordinance, Art. 57: household fee (German)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/2007/151/de#art_57"
+    },
+    {
+      "title": "FOPH: co-payment for persons resident in Switzerland",
+      "path": "https://www.bag.admin.ch/en/health-insurance-co-payment-for-persons-resident-in-switzerland"
+    },
+    {
+      "title": "FOPH: optional deductibles",
+      "path": "https://www.bag.admin.ch/en/health-insurance-optional-deductibles"
+    },
+    {
+      "title": "Health Insurance Ordinance, SR 832.102, Art. 93–104 (unofficial English translation)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/en#art_93"
+    },
+    {
+      "title": "Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 105, 124 and 130 (German)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_124"
+    },
+    {
+      "title": "FOPH: premium subsidies (with the cantonal offices)",
+      "path": "https://www.bag.admin.ch/en/health-insurance-premium-subsidies"
+    },
+    {
+      "title": "Federal Council: household fee falls step by step to CHF 300 by 2029 (19.06.2024)",
+      "path": "https://www.admin.ch/en/nsb?id=101502"
+    },
+    {
+      "title": "FSIO: AHV/IV/EO adjustments from 1 January 2027 (press release, German)",
+      "path": "https://www.bsv.admin.ch/de/newnsb/BqB41FVYi5FB"
+    },
+    {
+      "title": "FSIO: contribution tables for the self-employed and non-employed persons, valid from 1.1.2027 (PDF, DE/FR/IT)",
+      "path": "https://sozialversicherungen.admin.ch/de/d/6139/download"
+    },
+    {
+      "title": "AHV Ordinance (AHVV), SR 831.101, Art. 18–21 (German)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/de#art_21"
+    },
+    {
+      "title": "FDJP ordinance on the maximum interest rate for consumer credit, SR 221.214.111 (German)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/2021/791/de#art_1"
+    },
+    {
+      "title": "Code of Obligations, SR 220, tenancy Art. 257e, 264, 266c, 266l–266m (unofficial English translation)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_266_c"
+    },
+    {
+      "title": "Register Harmonisation Act, SR 431.02, Art. 11: registration within 14 days",
+      "path": "https://www.fedlex.admin.ch/eli/cc/2006/619/en#art_11"
+    },
+    {
+      "title": "ch.ch: notification of departure and registration",
+      "path": "https://www.ch.ch/en/housing/moving/notification-of-departure-and-registration/"
+    },
+    {
+      "title": "Ordinance on the Lease and Usufructuary Lease of Residential and Commercial Property (VMWG), SR 221.213.11, Art. 4–8, 12a, 13, 16 (German)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/1990/835_835_835/de#art_13"
+    },
+    {
+      "title": "Code of Obligations, SR 220, Art. 257a–257b (service charges), 269–270a (abusive rents, request for a reduction) (unofficial English translation)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_270_a"
+    },
+    {
+      "title": "FHO: mortgage reference interest rate (German)",
+      "path": "https://www.bwo.admin.ch/de/referenzzinssatz"
+    },
+    {
+      "title": "FSO: consumer price index in November 2026 (press release of 02.12.2026)",
+      "path": "https://statistik.admin.ch/en/news/2026-0060"
+    },
+    {
+      "title": "FSO: CPI, total index on all bases (indexation table)",
+      "path": "https://www.bfs.admin.ch/asset/de/cc-d-05.02.08"
+    },
+    {
+      "title": "Courts of the Canton of Zurich: cost increases and rents (flat rates used by the conciliation authorities; German)",
+      "path": "https://www.gerichte-zh.ch/de/themen/miete/mietzinsgestaltung/missbrauchskriterien/kostensteigerungen"
+    },
+    {
+      "title": "Swiss tenants’ association: leaflet on checking a rent reduction (German)",
+      "path": "https://mieterverband.ch/dam/jcr:fd452173-0c4e-468d-8150-efe0dff0b22e/2503_Merkblatt_Mietzinssenkung.pdf"
+    },
+    {
+      "title": "FTA: circular no. 220 of 22.09.2026, cold progression adjustment and interest rates, direct federal tax 2027 (German)",
+      "path": "https://www.estv.admin.ch/dam/de/sd-web/sqbIsYvx0tZg/2-220-D-2026-de.pdf"
+    },
+    {
+      "title": "FDF ordinance on the due date and interest for the direct federal tax, SR 642.124, Art. 1 (German)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/1993/717_717_717/de#art_1"
+    },
+    {
+      "title": "Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 26, 33, 33a, 163, 166 (German)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_33"
+    },
+    {
+      "title": "Schuldenberatung Schweiz (Debt Advice Switzerland): statistics of its member organisations 2025 (September 2026; German)",
+      "path": "https://schulden.ch/statistik/"
+    }
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "health-insurance-premiums-2027-by-canton",
+      "path": "data/health-insurance-premiums-2027-by-canton.csv",
+      "title": "Health insurance premiums 2027 by canton",
+      "description": "Mean monthly premiums 2027 and 2026 for compulsory basic health insurance (adults from 26, young adults 19–25, children 0–18) in the 26 cantons and Switzerland, the change, and the yearly cost for a family of two adults and two children. Figures of the Federal Office of Public Health (FOPH/BAG), compiled by Monetina. Ranked by the adult premium.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 2686,
+      "hash": "sha256:6b13c0705bf52e48ff81c3dc63043abfb7e629527db57f30bfbda6c01cda2886",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "homepage": "https://monetina.ch/en/health-insurance/premiums-2027-by-canton",
+      "checked": "2026-11-26",
+      "sources": [
+        {
+          "title": "FOPH: health insurance premiums 2027 (press release of 29.09.2026 with annex of average premiums by canton; German)",
+          "path": "https://www.bag.admin.ch/de/newnsb/BfuGvedj0OOX"
+        },
+        {
+          "title": "FOPH: average cantonal premiums 2026/2027 by age group (PDF, DE/FR/IT)",
+          "path": "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2026/09/29/f21880a8-516b-414a-8044-15f6e1c84c18.pdf"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "Rank",
+            "type": "integer",
+            "description": "Rank among the 26 cantons by the adult premium, 1 = lowest; empty for the Swiss mean."
+          },
+          {
+            "name": "Canton",
+            "type": "string",
+            "description": "Canton (English name); «Switzerland» is the Swiss mean."
+          },
+          {
+            "name": "Code",
+            "type": "string",
+            "description": "Canton abbreviation; CH for the Swiss mean."
+          },
+          {
+            "name": "Adults 2027",
+            "type": "number",
+            "description": "FOPH mean monthly premium 2027 for adults (26 and older), across all insurers, deductibles and models.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Adults 2026",
+            "type": "number",
+            "description": "FOPH mean monthly premium 2026 for adults (26 and older), across all insurers, deductibles and models.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Change adults CHF",
+            "type": "number",
+            "description": "Adults: change from 2026 to 2027 as the FOPH publishes it (worked out from unrounded premiums, so it can differ by 0.1 from the difference of the rounded columns).",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Change adults %",
+            "type": "number",
+            "description": "Adults: change from 2026 to 2027 as the FOPH publishes it, one decimal.",
+            "unit": "percent"
+          },
+          {
+            "name": "Young adults 2027",
+            "type": "number",
+            "description": "FOPH mean monthly premium 2027 for young adults (19 to 25), across all insurers, deductibles and models.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Young adults 2026",
+            "type": "number",
+            "description": "FOPH mean monthly premium 2026 for young adults (19 to 25), across all insurers, deductibles and models.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Children 2027",
+            "type": "number",
+            "description": "FOPH mean monthly premium 2027 for children (0 to 18), across all insurers, deductibles and models.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Children 2026",
+            "type": "number",
+            "description": "FOPH mean monthly premium 2026 for children (0 to 18), across all insurers, deductibles and models.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Family of 4 per year 2027",
+            "type": "number",
+            "description": "Premiums for two adults and two children for a year, (2 × adults + 2 × children) × 12, from the FOPH mean premiums 2027.",
+            "unit": "CHF per year"
+          },
+          {
+            "name": "Family of 4 per year 2026",
+            "type": "number",
+            "description": "Premiums for two adults and two children for a year, (2 × adults + 2 × children) × 12, from the FOPH mean premiums 2026.",
+            "unit": "CHF per year"
+          },
+          {
+            "name": "Change family CHF",
+            "type": "number",
+            "description": "Family of four: 2027 minus 2026.",
+            "unit": "CHF per year"
+          }
+        ],
+        "primaryKey": [
+          "Code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "pillar-3a-tax-saving-2026-by-canton",
+      "path": "data/pillar-3a-tax-saving-2026-by-canton.csv",
+      "title": "Pillar 3a tax saving 2026 by canton",
+      "description": "Tax saving of a full pillar 3a payment of CHF 7,373 in all 26 cantonal capitals, for 6 gross salaries, single and married (one income). Federal, cantonal and municipal income tax without church tax, calculated with the official tax calculator of the Federal Tax Administration (ESTV), tax year 2026 (the newest tariffs available), retrieved 2026-11-27. The payment is the maximum from 2027; for payments made by 31 December 2026, which count for tax year 2026, the maximum is lower and the saving slightly smaller. Basis of the Pillar 3a tax saving by canton 2026 (Steuerersparnis Säule 3a nach Kanton 2026).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 22415,
+      "hash": "sha256:f21ddb106aeb4e7790138cf96885358073dc2714f93955b2f6180a7830a09650",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "homepage": "https://monetina.ch/en/pillar-3a-tax-cantons",
+      "checked": "2026-11-27",
+      "sources": [
+        {
+          "title": "FTA: income and wealth tax calculator (federal, cantonal, communal, church; choose the language in the app)",
+          "path": "https://swisstaxcalculator.estv.admin.ch/#/calculator/income-wealth-tax"
+        },
+        {
+          "title": "FTA: maximum pillar 3a deductions (direct federal tax)",
+          "path": "https://www.estv.admin.ch/de/zinssaetze-hoechstabzuege-saeule-3a-direkte-bundessteuer"
+        },
+        {
+          "title": "FSIO: maximum pillar 3a deductions for tax year 2027 (German)",
+          "path": "https://www.bsv.admin.ch/de/newnsb/6ck3kzVxBNQ4"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "Canton",
+            "type": "string",
+            "description": "Canton (English name)."
+          },
+          {
+            "name": "Code",
+            "type": "string",
+            "description": "Canton abbreviation."
+          },
+          {
+            "name": "Municipality",
+            "type": "string",
+            "description": "The canton’s capital, where the tax was calculated."
+          },
+          {
+            "name": "Status",
+            "type": "string",
+            "description": "«single», or «married, one income» (no children)."
+          },
+          {
+            "name": "Gross salary (CHF)",
+            "type": "integer",
+            "description": "Gross salary of the only earner per year.",
+            "unit": "CHF per year"
+          },
+          {
+            "name": "Pillar 3a payment (CHF)",
+            "type": "integer",
+            "description": "Full pillar 3a payment for employees with a pension fund: CHF 7,373 (the maximum from 2027).",
+            "unit": "CHF per year"
+          },
+          {
+            "name": "Tax without 3a (CHF)",
+            "type": "integer",
+            "description": "Federal, cantonal and municipal income tax without the payment, tax year 2026, without church tax.",
+            "unit": "CHF per year"
+          },
+          {
+            "name": "Tax with 3a (CHF)",
+            "type": "integer",
+            "description": "The same tax with the payment deducted.",
+            "unit": "CHF per year"
+          },
+          {
+            "name": "Saving (CHF)",
+            "type": "integer",
+            "description": "Tax without 3a minus tax with 3a.",
+            "unit": "CHF per year"
+          },
+          {
+            "name": "Rate (%)",
+            "type": "number",
+            "description": "Saving divided by the payment.",
+            "unit": "percent"
+          },
+          {
+            "name": "Rank",
+            "type": "integer",
+            "description": "Rank of the canton among the 26 for the same status and gross salary, 1 = largest saving (ties in the official order of the cantons, as on the site). Single at CHF 100,000: the Pillar 3a tax saving by canton 2026."
+          }
+        ],
+        "primaryKey": [
+          "Code",
+          "Status",
+          "Gross salary (CHF)"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "example-budgets-2027",
+      "path": "data/example-budgets-2027.csv",
+      "title": "Example household budgets 2027",
+      "description": "The Example household budgets 2027 (Beispielbudgets 2027): what example households in the Swiss Plateau (Mittelland) need per month in 2027, by category, with and without rent. The amounts are Monetina’s example budgets, not a statistical survey; health insurance uses the FOPH mean premium 2027, the radio and TV fee the legal amount, and the pillar 3a line stays below the legal maximum. Taxes depend heavily on canton and commune.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 890,
+      "hash": "sha256:0efc284b2cc4102e5fb11a41f9d455aab5936e10208e2ff9dcfd8b1c2dbe6596",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "homepage": "https://monetina.ch/en/guide/cost-of-living-switzerland",
+      "checked": "2026-11-26",
+      "sources": [
+        {
+          "title": "FOPH: health insurance premiums 2027 (press release of 29.09.2026 with annex of average premiums by canton; German)",
+          "path": "https://www.bag.admin.ch/de/newnsb/BfuGvedj0OOX"
+        },
+        {
+          "title": "Radio and Television Ordinance, Art. 57: household fee (German)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/2007/151/de#art_57"
+        },
+        {
+          "title": "FSIO: maximum pillar 3a deductions for tax year 2027 (German)",
+          "path": "https://www.bsv.admin.ch/de/newnsb/6ck3kzVxBNQ4"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "Household code",
+            "type": "string",
+            "description": "Example household: single, couple, family (two adults, two school-age children), student (shares a flat with two others), retired (retired couple)."
+          },
+          {
+            "name": "Household",
+            "type": "string",
+            "description": "Example household (English label as on monetina.ch)."
+          },
+          {
+            "name": "Net income (CHF)",
+            "type": "integer",
+            "description": "Net income per month in the example.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Rent (CHF)",
+            "type": "integer",
+            "description": "Rent including service charges (for the student: a room in a shared flat). Per month.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Health insurance premium (CHF)",
+            "type": "integer",
+            "description": "Basic health insurance premiums: FOPH mean premium 2027 for Switzerland, rounded to CHF 10 per person. Per month.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Health costs reserve (CHF)",
+            "type": "integer",
+            "description": "Reserve for deductible and co-payment (for the retired couple also dentist and glasses). Per month.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Household and communication (CHF)",
+            "type": "integer",
+            "description": "Household contents and liability insurance, radio and TV fee (Serafe), electricity, internet and mobile phone. Per month.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Food (CHF)",
+            "type": "integer",
+            "description": "Food and household, eating out, lunch out. Per month.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Transport (CHF)",
+            "type": "integer",
+            "description": "Public transport, bike, car. Per month.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Children and education (CHF)",
+            "type": "integer",
+            "description": "Childcare, school and pocket money; for the student tuition fees and materials. Per month.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Clothes and leisure (CHF)",
+            "type": "integer",
+            "description": "Clothes, hairdresser, leisure, sport, holidays (reserve), gifts. Per month.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Taxes (CHF)",
+            "type": "integer",
+            "description": "Reserve for income and wealth taxes; depends heavily on canton and commune. Per month.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Pillar 3a (CHF)",
+            "type": "integer",
+            "description": "Payment into pillar 3a (below the legal maximum). Per month.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Total incl. rent (CHF)",
+            "type": "integer",
+            "description": "All spending including taxes and pillar 3a, per month.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Total without rent (CHF)",
+            "type": "integer",
+            "description": "The same without rent.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Core spending (CHF)",
+            "type": "integer",
+            "description": "The same without rent, taxes and pillar 3a.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Left over (CHF)",
+            "type": "integer",
+            "description": "Net income minus the total.",
+            "unit": "CHF per month"
+          },
+          {
+            "name": "Rent share of net income (%)",
+            "type": "number",
+            "description": "Rent divided by net income.",
+            "unit": "percent"
+          },
+          {
+            "name": "Savings rate incl. pillar 3a (%)",
+            "type": "number",
+            "description": "What is left over plus the pillar 3a payment, divided by net income.",
+            "unit": "percent"
+          }
+        ],
+        "primaryKey": [
+          "Household code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "deductible-break-even-2027",
+      "path": "data/deductible-break-even-2027.csv",
+      "title": "Deductible break-even 2027",
+      "description": "The Deductible break-even 2027 (Franchise 300 oder 2'500: Grenze 2027): health costs per year above which the ordinary CHF 300 deductible is cheaper than a higher one, for adults, with the legal maximum premium discount and the co-payment of 10 % up to CHF 700 a year. Same formula as the Monetina deductible calculator: 12 × premium + deductible paid + co-payment.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 231,
+      "hash": "sha256:e3fa6c6f76ec950cc1df1de74c138131066a5c07fe0b066a5998f27d2858005c",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "homepage": "https://monetina.ch/en/guide/changing-deductible",
+      "checked": "2026-11-26",
+      "sources": [
+        {
+          "title": "FOPH: co-payment for persons resident in Switzerland",
+          "path": "https://www.bag.admin.ch/en/health-insurance-co-payment-for-persons-resident-in-switzerland"
+        },
+        {
+          "title": "FOPH: optional deductibles",
+          "path": "https://www.bag.admin.ch/en/health-insurance-optional-deductibles"
+        },
+        {
+          "title": "Health Insurance Ordinance, SR 832.102, Art. 93–104 (unofficial English translation)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/en#art_93"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "Deductible (CHF)",
+            "type": "integer",
+            "description": "The higher deductible compared with the ordinary CHF 300 (adults).",
+            "unit": "CHF per year"
+          },
+          {
+            "name": "Extra risk (CHF)",
+            "type": "integer",
+            "description": "Deductible minus CHF 300.",
+            "unit": "CHF per year"
+          },
+          {
+            "name": "Maximum premium discount (CHF)",
+            "type": "integer",
+            "description": "The legal maximum discount per year: 70 % of the extra risk (KVV Art. 95 Abs. 2bis).",
+            "unit": "CHF per year"
+          },
+          {
+            "name": "Break-even health costs (CHF)",
+            "type": "integer",
+            "description": "Health costs per year from which the CHF 300 deductible is no dearer (first franc, rounded to CHF 10). With a smaller discount the break-even is lower. For CHF 2500: the Deductible break-even 2027.",
+            "unit": "CHF per year"
+          },
+          {
+            "name": "Most it costs more (CHF)",
+            "type": "integer",
+            "description": "The most the higher deductible can cost more than CHF 300 in a year (very high health costs).",
+            "unit": "CHF per year"
+          }
+        ],
+        "primaryKey": [
+          "Deductible (CHF)"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "tax-return-deadlines-2026-by-canton",
+      "path": "data/tax-return-deadlines-2026-by-canton.csv",
+      "title": "Tax return deadlines 2026 by canton",
+      "description": "Deadline for the 2026 tax return (filed in 2027) in each canton, a different date for the self-employed where stated, and how to extend it, each from the canton’s own tax administration page. Fixed calendar dates only. Re-read every year when the cantons publish the new dates (usually January–February).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 12206,
+      "hash": "sha256:115c833fb5dc09ba6c1228fc361bbe85e1372e745c0d83da4adc412dc3be65ac",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "homepage": "https://monetina.ch/en/guide/tax-return-deadlines-cantons",
+      "sources": [
+        {
+          "title": "Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 105, 124 and 130 (German)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_124"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "Canton",
+            "type": "string",
+            "description": "Canton (English name)."
+          },
+          {
+            "name": "Code",
+            "type": "string",
+            "description": "Canton abbreviation."
+          },
+          {
+            "name": "Tax year",
+            "type": "integer",
+            "description": "The tax year of the return (filed in 2027)."
+          },
+          {
+            "name": "Deadline",
+            "type": "date",
+            "description": "Filing deadline for private individuals and employees, where the canton states a date."
+          },
+          {
+            "name": "Deadline type",
+            "type": "string",
+            "description": "«date»; «on the return» (the deadline is printed on the return the canton sends); «not published yet» (only the extension rule is published); «no rule» (the official page could not be read: see the source URL)."
+          },
+          {
+            "name": "Deadline note",
+            "type": "string",
+            "description": "Qualifier to the deadline."
+          },
+          {
+            "name": "Deadline self-employed",
+            "type": "date",
+            "description": "A different deadline for the self-employed, where the canton states one."
+          },
+          {
+            "name": "Self-employed note",
+            "type": "string",
+            "description": "Qualifier to that deadline."
+          },
+          {
+            "name": "Extension",
+            "type": "string",
+            "description": "How to extend the deadline, in short (English)."
+          },
+          {
+            "name": "Authority",
+            "type": "string",
+            "description": "The cantonal tax administration."
+          },
+          {
+            "name": "Source URL",
+            "type": "string",
+            "description": "The official page the row rests on.",
+            "format": "uri"
+          },
+          {
+            "name": "Further source URLs",
+            "type": "string",
+            "description": "Further official pages, separated by spaces."
+          },
+          {
+            "name": "Checked",
+            "type": "date",
+            "description": "The day the official pages were read."
+          }
+        ],
+        "primaryKey": [
+          "Code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "premium-reduction-2027-by-canton",
+      "path": "data/premium-reduction-2027-by-canton.csv",
+      "title": "Health insurance premium reduction 2027 by canton",
+      "description": "How to get the individual premium reduction (IPV) for 2027 in each canton (automatic, form sent by the canton, or own application) and by when, from the canton’s own official page.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 16372,
+      "hash": "sha256:611b10fba6a6b653ab0ee3b156a2505953892d21d3f57dd32a989ead1398c710",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "homepage": "https://monetina.ch/en/guide/premium-reduction-deadlines-cantons",
+      "sources": [
+        {
+          "title": "FOPH: premium subsidies (with the cantonal offices)",
+          "path": "https://www.bag.admin.ch/en/health-insurance-premium-subsidies"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "Canton",
+            "type": "string",
+            "description": "Canton (English name)."
+          },
+          {
+            "name": "Code",
+            "type": "string",
+            "description": "Canton abbreviation."
+          },
+          {
+            "name": "Year",
+            "type": "integer",
+            "description": "The year the premium reduction is for."
+          },
+          {
+            "name": "How",
+            "type": "string",
+            "description": "«auto»: automatic; «auto-some»: automatic; some groups must apply; «form»: on application; the canton writes to likely claimants; «apply»: on application."
+          },
+          {
+            "name": "How (text)",
+            "type": "string",
+            "description": "The same in words."
+          },
+          {
+            "name": "Deadline",
+            "type": "string",
+            "description": "The application deadline, in short (English)."
+          },
+          {
+            "name": "Last day",
+            "type": "date",
+            "description": "The last day of that deadline, where it is a fixed date."
+          },
+          {
+            "name": "Rule",
+            "type": "string",
+            "description": "The rule in 1–3 sentences (English), fixed calendar dates only."
+          },
+          {
+            "name": "Authority",
+            "type": "string",
+            "description": "The office that publishes the rule."
+          },
+          {
+            "name": "Source URL",
+            "type": "string",
+            "description": "The official page the row rests on.",
+            "format": "uri"
+          },
+          {
+            "name": "Further source URLs",
+            "type": "string",
+            "description": "Further official pages (law, information sheet), separated by spaces."
+          },
+          {
+            "name": "Checked",
+            "type": "date",
+            "description": "The day the official pages were read."
+          }
+        ],
+        "primaryKey": [
+          "Code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "swiss-figures-2027",
+      "path": "data/swiss-figures-2027.csv",
+      "title": "Swiss figures 2027",
+      "description": "Every legal amount and rate the Monetina calculators, guides and templates use in the 2027 edition (health insurance, radio and TV fee, pillar 3a, AHV for the self-employed, consumer credit, tenancy, rent reduction, direct federal tax), each with its official sources.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 57981,
+      "hash": "sha256:aece85f0d23d5a8ddc1cfb39437fee4d63305f37a6b0531893a01d5471383784",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "homepage": "https://monetina.ch/en/method",
+      "checked": "2026-11-26",
+      "sources": [
+        {
+          "title": "FOPH: co-payment for persons resident in Switzerland",
+          "path": "https://www.bag.admin.ch/en/health-insurance-co-payment-for-persons-resident-in-switzerland"
+        },
+        {
+          "title": "FOPH: optional deductibles",
+          "path": "https://www.bag.admin.ch/en/health-insurance-optional-deductibles"
+        },
+        {
+          "title": "Health Insurance Ordinance, SR 832.102, Art. 93–104 (unofficial English translation)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/en#art_93"
+        },
+        {
+          "title": "Radio and Television Ordinance, Art. 57: household fee (German)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/2007/151/de#art_57"
+        },
+        {
+          "title": "Federal Council: household fee falls step by step to CHF 300 by 2029 (19.06.2024)",
+          "path": "https://www.admin.ch/en/nsb?id=101502"
+        },
+        {
+          "title": "FSIO: maximum pillar 3a deductions for tax year 2027 (German)",
+          "path": "https://www.bsv.admin.ch/de/newnsb/6ck3kzVxBNQ4"
+        },
+        {
+          "title": "FTA: maximum pillar 3a deductions (direct federal tax)",
+          "path": "https://www.estv.admin.ch/de/zinssaetze-hoechstabzuege-saeule-3a-direkte-bundessteuer"
+        },
+        {
+          "title": "FSIO: AHV/IV/EO adjustments from 1 January 2027 (press release, German)",
+          "path": "https://www.bsv.admin.ch/de/newnsb/BqB41FVYi5FB"
+        },
+        {
+          "title": "FSIO: contribution tables for the self-employed and non-employed persons, valid from 1.1.2027 (PDF, DE/FR/IT)",
+          "path": "https://sozialversicherungen.admin.ch/de/d/6139/download"
+        },
+        {
+          "title": "AHV Ordinance (AHVV), SR 831.101, Art. 18–21 (German)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/de#art_21"
+        },
+        {
+          "title": "FDJP ordinance on the maximum interest rate for consumer credit, SR 221.214.111 (German)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/2021/791/de#art_1"
+        },
+        {
+          "title": "Code of Obligations, SR 220, tenancy Art. 257e, 264, 266c, 266l–266m (unofficial English translation)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_266_c"
+        },
+        {
+          "title": "Register Harmonisation Act, SR 431.02, Art. 11: registration within 14 days",
+          "path": "https://www.fedlex.admin.ch/eli/cc/2006/619/en#art_11"
+        },
+        {
+          "title": "ch.ch: notification of departure and registration",
+          "path": "https://www.ch.ch/en/housing/moving/notification-of-departure-and-registration/"
+        },
+        {
+          "title": "Ordinance on the Lease and Usufructuary Lease of Residential and Commercial Property (VMWG), SR 221.213.11, Art. 4–8, 12a, 13, 16 (German)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/1990/835_835_835/de#art_13"
+        },
+        {
+          "title": "Code of Obligations, SR 220, Art. 257a–257b (service charges), 269–270a (abusive rents, request for a reduction) (unofficial English translation)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_270_a"
+        },
+        {
+          "title": "FHO: mortgage reference interest rate (German)",
+          "path": "https://www.bwo.admin.ch/de/referenzzinssatz"
+        },
+        {
+          "title": "FSO: consumer price index in November 2026 (press release of 02.12.2026)",
+          "path": "https://statistik.admin.ch/en/news/2026-0060"
+        },
+        {
+          "title": "FSO: CPI, total index on all bases (indexation table)",
+          "path": "https://www.bfs.admin.ch/asset/de/cc-d-05.02.08"
+        },
+        {
+          "title": "Courts of the Canton of Zurich: cost increases and rents (flat rates used by the conciliation authorities; German)",
+          "path": "https://www.gerichte-zh.ch/de/themen/miete/mietzinsgestaltung/missbrauchskriterien/kostensteigerungen"
+        },
+        {
+          "title": "Swiss tenants’ association: leaflet on checking a rent reduction (German)",
+          "path": "https://mieterverband.ch/dam/jcr:fd452173-0c4e-468d-8150-efe0dff0b22e/2503_Merkblatt_Mietzinssenkung.pdf"
+        },
+        {
+          "title": "FTA: circular no. 220 of 22.09.2026, cold progression adjustment and interest rates, direct federal tax 2027 (German)",
+          "path": "https://www.estv.admin.ch/dam/de/sd-web/sqbIsYvx0tZg/2-220-D-2026-de.pdf"
+        },
+        {
+          "title": "FDF ordinance on the due date and interest for the direct federal tax, SR 642.124, Art. 1 (German)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/1993/717_717_717/de#art_1"
+        },
+        {
+          "title": "Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 26, 33, 33a, 163, 166 (German)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_33"
+        },
+        {
+          "title": "FTA: income and wealth tax calculator (federal, cantonal, communal, church; choose the language in the app)",
+          "path": "https://swisstaxcalculator.estv.admin.ch/#/calculator/income-wealth-tax"
+        },
+        {
+          "title": "Schuldenberatung Schweiz (Debt Advice Switzerland): statistics of its member organisations 2025 (September 2026; German)",
+          "path": "https://schulden.ch/statistik/"
+        }
+      ],
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "Figure",
+            "type": "string",
+            "description": "Name of the value in the site’s code (lib/rates.mjs), e.g. KVG.adultMaxCoinsurance; [n] = item n of a list, counted from 0."
+          },
+          {
+            "name": "Group",
+            "type": "string",
+            "description": "Topic."
+          },
+          {
+            "name": "Description",
+            "type": "string",
+            "description": "What the value is (English), with the legal basis where it is a legal amount."
+          },
+          {
+            "name": "Value",
+            "type": "number",
+            "description": "The value, where it is a number (see Unit)."
+          },
+          {
+            "name": "Value (text)",
+            "type": "string",
+            "description": "The value, where it is a date (ISO 8601), a day of the year or a text."
+          },
+          {
+            "name": "Unit",
+            "type": "string",
+            "description": "Unit of the value. «share» = a fraction of 1; «percent» = in %."
+          },
+          {
+            "name": "Year",
+            "type": "integer",
+            "description": "The year the value applies to (the 2027 edition unless the source states another year)."
+          },
+          {
+            "name": "Source keys",
+            "type": "string",
+            "description": "The sources the site’s code names for this group of figures (sourceKeys in lib/rates.mjs, keys of lib/sources.mjs), separated by spaces; titles in datapackage.json."
+          },
+          {
+            "name": "Source URLs",
+            "type": "string",
+            "description": "The official pages of those sources, in the same order, separated by spaces."
+          },
+          {
+            "name": "Checked",
+            "type": "date",
+            "description": "The day the edition’s figures were last checked against their sources (lib/rates.mjs CHECKED)."
+          }
+        ],
+        "primaryKey": [
+          "Figure"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

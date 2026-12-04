@@ -1,0 +1,118 @@
+# Swiss household figures 2027
+
+Open data from [Monetina](https://monetina.ch), a free Swiss website with calculators for budget, health insurance, pillar 3a, rent and taxes in German, French, Italian and English. Every figure here is the one the site shows, generated from the site’s own code, with the official source it rests on.
+
+Edition 2027, version 2027, generated 2026-12-04. Licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit «Monetina (monetina.ch)».
+
+A calculation aid, not financial, tax or insurance advice.
+
+## Main figures
+
+| Name | Figure | File |
+|---|---|---|
+| Example household budgets 2027 | One person needs CHF 4,736 a month, a couple CHF 7,756, a family with two children CHF 9,506, including taxes and pillar 3a. Without rent: CHF 3,136, CHF 5,656 and CHF 7,006. | `data/example-budgets-2027.csv` |
+| Deductible break-even 2027 | From CHF 2,010 of health costs a year, the CHF 300 deductible is cheaper than CHF 2,500 (adults, maximum premium discount). | `data/deductible-break-even-2027.csv` |
+| Pillar 3a tax saving by canton 2026 | A full pillar 3a payment of CHF 7,373 at a gross salary of CHF 100,000 (single) saves from CHF 1,025 in Zug to CHF 2,399 in Basel-Landschaft, across all 26 cantons. | `data/pillar-3a-tax-saving-2026-by-canton.csv` |
+
+In German: Beispielbudgets 2027, Franchise 300 oder 2'500: Grenze 2027, Steuerersparnis Säule 3a nach Kanton 2026. In French: Budgets types 2027, Franchise 300 ou 2'500 : seuil 2027, Économie d’impôt pilier 3a par canton 2026. In Italian: Budget tipo 2027, Franchigia 300 o 2'500: soglia 2027, Risparmio fiscale pilastro 3a per Cantone 2026.
+
+Method of each figure: [Example household budgets 2027](https://monetina.ch/so-rechnen-wir#budget), [Deductible break-even 2027](https://monetina.ch/so-rechnen-wir#franchise), [Pillar 3a tax saving by canton 2026](https://monetina.ch/so-rechnen-wir#p3a) on the method page [https://monetina.ch/so-rechnen-wir](https://monetina.ch/so-rechnen-wir) (English: [https://monetina.ch/en/method](https://monetina.ch/en/method)).
+
+## Files
+
+| File | Rows | What | On the site |
+|---|---|---|---|
+| `data/health-insurance-premiums-2027-by-canton.csv` | 27 | Health insurance premiums 2027 by canton | [monetina.ch/en/health-insurance/premiums-2027-by-canton](https://monetina.ch/en/health-insurance/premiums-2027-by-canton) |
+| `data/pillar-3a-tax-saving-2026-by-canton.csv` | 312 | Pillar 3a tax saving 2026 by canton | [monetina.ch/en/pillar-3a-tax-cantons](https://monetina.ch/en/pillar-3a-tax-cantons) |
+| `data/example-budgets-2027.csv` | 5 | Example household budgets 2027 | [monetina.ch/en/guide/cost-of-living-switzerland](https://monetina.ch/en/guide/cost-of-living-switzerland) |
+| `data/deductible-break-even-2027.csv` | 5 | Deductible break-even 2027 | [monetina.ch/en/guide/changing-deductible](https://monetina.ch/en/guide/changing-deductible) |
+| `data/tax-return-deadlines-2026-by-canton.csv` | 26 | Tax return deadlines 2026 by canton | [monetina.ch/en/guide/tax-return-deadlines-cantons](https://monetina.ch/en/guide/tax-return-deadlines-cantons) |
+| `data/premium-reduction-2027-by-canton.csv` | 26 | Health insurance premium reduction 2027 by canton | [monetina.ch/en/guide/premium-reduction-deadlines-cantons](https://monetina.ch/en/guide/premium-reduction-deadlines-cantons) |
+| `data/swiss-figures-2027.csv` | 136 | Swiss figures 2027 | [monetina.ch/en/method](https://monetina.ch/en/method) |
+| `datapackage.json` | | Frictionless Data Package: every file’s fields with type, unit and description, the licence and the sources | |
+| `CITATION.cff`, `.zenodo.json` | | Citation and archive metadata (GitHub «Cite this repository», Zenodo DOI) | |
+
+Format: UTF-8, comma as separator, point as decimal mark, one header row, no thousands separators. Amounts in Swiss francs (CHF), dates in ISO 8601 (YYYY-MM-DD). Units are in each field’s description in `datapackage.json`. The site also offers Excel-friendly versions of two tables (semicolon as separator): [premiums](https://monetina.ch/en/data/premiums-2027.csv) and [pillar 3a](https://monetina.ch/en/data/pillar-3a-tax-saving-2026.csv).
+
+## Method
+
+**Health insurance premiums 2027 by canton.** Mean monthly premiums 2027 and 2026 for compulsory basic health insurance (adults from 26, young adults 19–25, children 0–18) in the 26 cantons and Switzerland, the change, and the yearly cost for a family of two adults and two children. Figures of the Federal Office of Public Health (FOPH/BAG), compiled by Monetina. Ranked by the adult premium.
+
+**Pillar 3a tax saving 2026 by canton.** Tax saving of a full pillar 3a payment of CHF 7,373 in all 26 cantonal capitals, for 6 gross salaries, single and married (one income). Federal, cantonal and municipal income tax without church tax, calculated with the official tax calculator of the Federal Tax Administration (ESTV), tax year 2026 (the newest tariffs available), retrieved 2026-11-27. The payment is the maximum from 2027; for payments made by 31 December 2026, which count for tax year 2026, the maximum is lower and the saving slightly smaller. Basis of the Pillar 3a tax saving by canton 2026 (Steuerersparnis Säule 3a nach Kanton 2026).
+
+**Example household budgets 2027.** The Example household budgets 2027 (Beispielbudgets 2027): what example households in the Swiss Plateau (Mittelland) need per month in 2027, by category, with and without rent. The amounts are Monetina’s example budgets, not a statistical survey; health insurance uses the FOPH mean premium 2027, the radio and TV fee the legal amount, and the pillar 3a line stays below the legal maximum. Taxes depend heavily on canton and commune.
+
+**Deductible break-even 2027.** The Deductible break-even 2027 (Franchise 300 oder 2'500: Grenze 2027): health costs per year above which the ordinary CHF 300 deductible is cheaper than a higher one, for adults, with the legal maximum premium discount and the co-payment of 10 % up to CHF 700 a year. Same formula as the Monetina deductible calculator: 12 × premium + deductible paid + co-payment.
+
+**Tax return deadlines 2026 by canton.** Deadline for the 2026 tax return (filed in 2027) in each canton, a different date for the self-employed where stated, and how to extend it, each from the canton’s own tax administration page. Fixed calendar dates only. Re-read every year when the cantons publish the new dates (usually January–February).
+
+**Health insurance premium reduction 2027 by canton.** How to get the individual premium reduction (IPV) for 2027 in each canton (automatic, form sent by the canton, or own application) and by when, from the canton’s own official page.
+
+**Swiss figures 2027.** Every legal amount and rate the Monetina calculators, guides and templates use in the 2027 edition (health insurance, radio and TV fee, pillar 3a, AHV for the self-employed, consumer credit, tenancy, rent reduction, direct federal tax), each with its official sources.
+
+How the calculators work, with every formula: [https://monetina.ch/en/method](https://monetina.ch/en/method).
+
+## Sources
+
+- FOPH: health insurance premiums 2027 (press release of 29.09.2026 with annex of average premiums by canton; German): <https://www.bag.admin.ch/de/newnsb/BfuGvedj0OOX>
+- FOPH: average cantonal premiums 2026/2027 by age group (PDF, DE/FR/IT): <https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2026/09/29/f21880a8-516b-414a-8044-15f6e1c84c18.pdf>
+- FTA: income and wealth tax calculator (federal, cantonal, communal, church; choose the language in the app): <https://swisstaxcalculator.estv.admin.ch/#/calculator/income-wealth-tax>
+- FTA: maximum pillar 3a deductions (direct federal tax): <https://www.estv.admin.ch/de/zinssaetze-hoechstabzuege-saeule-3a-direkte-bundessteuer>
+- FSIO: maximum pillar 3a deductions for tax year 2027 (German): <https://www.bsv.admin.ch/de/newnsb/6ck3kzVxBNQ4>
+- Radio and Television Ordinance, Art. 57: household fee (German): <https://www.fedlex.admin.ch/eli/cc/2007/151/de#art_57>
+- FOPH: co-payment for persons resident in Switzerland: <https://www.bag.admin.ch/en/health-insurance-co-payment-for-persons-resident-in-switzerland>
+- FOPH: optional deductibles: <https://www.bag.admin.ch/en/health-insurance-optional-deductibles>
+- Health Insurance Ordinance, SR 832.102, Art. 93–104 (unofficial English translation): <https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/en#art_93>
+- Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 105, 124 and 130 (German): <https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_124>
+- FOPH: premium subsidies (with the cantonal offices): <https://www.bag.admin.ch/en/health-insurance-premium-subsidies>
+- Federal Council: household fee falls step by step to CHF 300 by 2029 (19.06.2024): <https://www.admin.ch/en/nsb?id=101502>
+- FSIO: AHV/IV/EO adjustments from 1 January 2027 (press release, German): <https://www.bsv.admin.ch/de/newnsb/BqB41FVYi5FB>
+- FSIO: contribution tables for the self-employed and non-employed persons, valid from 1.1.2027 (PDF, DE/FR/IT): <https://sozialversicherungen.admin.ch/de/d/6139/download>
+- AHV Ordinance (AHVV), SR 831.101, Art. 18–21 (German): <https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/de#art_21>
+- FDJP ordinance on the maximum interest rate for consumer credit, SR 221.214.111 (German): <https://www.fedlex.admin.ch/eli/cc/2021/791/de#art_1>
+- Code of Obligations, SR 220, tenancy Art. 257e, 264, 266c, 266l–266m (unofficial English translation): <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_266_c>
+- Register Harmonisation Act, SR 431.02, Art. 11: registration within 14 days: <https://www.fedlex.admin.ch/eli/cc/2006/619/en#art_11>
+- ch.ch: notification of departure and registration: <https://www.ch.ch/en/housing/moving/notification-of-departure-and-registration/>
+- Ordinance on the Lease and Usufructuary Lease of Residential and Commercial Property (VMWG), SR 221.213.11, Art. 4–8, 12a, 13, 16 (German): <https://www.fedlex.admin.ch/eli/cc/1990/835_835_835/de#art_13>
+- Code of Obligations, SR 220, Art. 257a–257b (service charges), 269–270a (abusive rents, request for a reduction) (unofficial English translation): <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_270_a>
+- FHO: mortgage reference interest rate (German): <https://www.bwo.admin.ch/de/referenzzinssatz>
+- FSO: consumer price index in November 2026 (press release of 02.12.2026): <https://statistik.admin.ch/en/news/2026-0060>
+- FSO: CPI, total index on all bases (indexation table): <https://www.bfs.admin.ch/asset/de/cc-d-05.02.08>
+- Courts of the Canton of Zurich: cost increases and rents (flat rates used by the conciliation authorities; German): <https://www.gerichte-zh.ch/de/themen/miete/mietzinsgestaltung/missbrauchskriterien/kostensteigerungen>
+- Swiss tenants’ association: leaflet on checking a rent reduction (German): <https://mieterverband.ch/dam/jcr:fd452173-0c4e-468d-8150-efe0dff0b22e/2503_Merkblatt_Mietzinssenkung.pdf>
+- FTA: circular no. 220 of 22.09.2026, cold progression adjustment and interest rates, direct federal tax 2027 (German): <https://www.estv.admin.ch/dam/de/sd-web/sqbIsYvx0tZg/2-220-D-2026-de.pdf>
+- FDF ordinance on the due date and interest for the direct federal tax, SR 642.124, Art. 1 (German): <https://www.fedlex.admin.ch/eli/cc/1993/717_717_717/de#art_1>
+- Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 26, 33, 33a, 163, 166 (German): <https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_33>
+- Schuldenberatung Schweiz (Debt Advice Switzerland): statistics of its member organisations 2025 (September 2026; German): <https://schulden.ch/statistik/>
+- `data/tax-return-deadlines-2026-by-canton.csv` and `data/premium-reduction-2027-by-canton.csv`: the canton’s own official page, in the columns «Source URL» and «Further source URLs» of each row, with the day it was read («Checked»).
+
+The figures in `data/swiss-figures-2027.csv` name their sources per row («Source keys», «Source URLs»).
+
+## Updates
+
+- One edition a year, named after the year it is for (this is the 2027 edition). Legal amounts change on 1 January; the edition is prepared in the autumn before, as the federal offices publish them.
+- Health insurance premiums: every autumn, after the Federal Office of Public Health publishes the next year’s premiums (late September).
+- Pillar 3a: when the Federal Tax Administration’s tax calculator has the new tariffs.
+- Tax return and premium reduction deadlines: re-read every year when the cantons publish the new dates (most in January and February).
+- Corrections between editions get a new release with a version such as 2027.1. Found a mistake? Write to hallo@monetina.ch.
+
+## How to cite
+
+Kacper Bloch, Monetina (2026). *Swiss household figures 2027* (version 2027) [Data set]. https://monetina.ch. Licence CC BY 4.0.
+
+For a single figure, a line like «Source: Example household budgets 2027, monetina.ch (CC BY 4.0)» or «Quelle: Beispielbudgets 2027, monetina.ch (CC BY 4.0)» is enough. Please name the official source as well (for the premiums the Federal Office of Public Health, for the 3a figures the Federal Tax Administration).
+
+## Licence
+
+The compilation (the CSV files, `datapackage.json` and this documentation) is licensed under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0): you may share and adapt it for any purpose, also commercially and in the media, if you credit «Monetina (monetina.ch)» with a link and indicate changes. The underlying figures come from the official sources listed above. See `LICENSE`.
+
+## Deutsch
+
+Offene Daten von Monetina (monetina.ch), einer kostenlosen Schweizer Website mit Rechnern zu Budget, Krankenkasse, Säule 3a, Miete und Steuern. Jede Zahl ist dieselbe wie auf der Website, direkt aus deren Code erzeugt, mit der amtlichen Quelle.
+
+- **Beispielbudgets 2027:** Eine Einzelperson braucht CHF 4'736 pro Monat, ein Paar CHF 7'756 und eine Familie mit zwei Kindern CHF 9'506, jeweils inklusive Steuern und Säule 3a; ohne Miete CHF 3'136, CHF 5'656 und CHF 7'006. Es sind Beispielbudgets für das Mittelland, keine statistische Erhebung.
+- **Franchise 300 oder 2'500: Grenze 2027:** Ab CHF 2'010 Gesundheitskosten im Jahr ist die Franchise 300 günstiger als die Franchise 2500 (Erwachsene, gesetzlicher Höchstrabatt).
+- **Steuerersparnis Säule 3a nach Kanton 2026:** Eine volle Einzahlung von CHF 7'373 in die Säule 3a spart bei CHF 100'000 Bruttolohn (ledig) zwischen CHF 1'025 in Zug und CHF 2'399 in Basel-Landschaft (ESTV-Steuerrechner, Steuerjahr 2026).
+- Dazu die mittleren Krankenkassenprämien 2027 nach Kanton (BAG), die Fristen für die Steuererklärung 2026 und die Prämienverbilligung 2027 in allen Kantonen (amtliche Seiten der Kantone) und alle gesetzlichen Beträge der Ausgabe 2027 mit Quelle.
+
+Methode: [https://monetina.ch/so-rechnen-wir](https://monetina.ch/so-rechnen-wir) (Abschnitte [Beispielbudgets 2027](https://monetina.ch/so-rechnen-wir#budget), [Franchise 300 oder 2'500: Grenze 2027](https://monetina.ch/so-rechnen-wir#franchise), [Steuerersparnis Säule 3a nach Kanton 2026](https://monetina.ch/so-rechnen-wir#p3a)). Aktualisierung: eine Ausgabe pro Jahr, die Prämien jeden Herbst. Lizenz: CC BY 4.0, Quellenangabe «Monetina (monetina.ch)», zum Beispiel «Quelle: Beispielbudgets 2027, monetina.ch (CC BY 4.0)». Rechenhilfe, keine Finanz-, Steuer- oder Versicherungsberatung. Kontakt: hallo@monetina.ch.

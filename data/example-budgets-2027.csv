@@ -1,0 +1,6 @@
+Household code,Household,Net income (CHF),Rent (CHF),Health insurance premium (CHF),Health costs reserve (CHF),Household and communication (CHF),Food (CHF),Transport (CHF),Children and education (CHF),Clothes and leisure (CHF),Taxes (CHF),Pillar 3a (CHF),Total incl. rent (CHF),Total without rent (CHF),Core spending (CHF),Left over (CHF),Rent share of net income (%),Savings rate incl. pillar 3a (%)
+single,Single person,5500,1600,490,50,176,800,120,0,550,650,300,4736,3136,2186,764,29.09,19.35
+couple,Couple,9500,2100,980,100,246,1300,400,0,930,1100,600,7756,5656,3956,1744,22.11,24.67
+family,"Family, 2 children",10500,2500,1240,120,296,1500,600,900,1150,900,300,9506,7006,5806,994,23.81,12.32
+student,Student (shared flat),2100,750,340,30,94,470,70,150,170,0,0,2074,1324,1324,26,35.71,1.24
+retired,Retired couple,6000,1700,980,250,236,1050,200,0,770,600,0,5786,4086,3486,214,28.33,3.57
