@@ -5,7 +5,7 @@
   "title": "Swiss household figures 2027",
   "description": "Open data from Monetina (monetina.ch): the Example household budgets 2027, the Deductible break-even 2027, the Pillar 3a tax saving by canton 2026, health insurance premiums by canton, cantonal deadlines and the legal amounts of the 2027 edition, each with its official source. A calculation aid, not advice.",
   "version": "2027",
-  "created": "2026-12-04T00:00:00Z",
+  "created": "2026-12-06T00:00:00Z",
   "homepage": "https://monetina.ch",
   "keywords": [
     "Switzerland",
@@ -119,6 +119,14 @@
       "path": "https://www.ch.ch/en/housing/moving/notification-of-departure-and-registration/"
     },
     {
+      "title": "Road Traffic Licensing Ordinance (VZV), SR 741.51, Art. 74: report a new address within 14 days (German)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de#art_74"
+    },
+    {
+      "title": "Tax Harmonisation Act (StHG), SR 642.14, Art. 68: change of residence within Switzerland (German)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/1991/1256_1256_1256/de#art_68"
+    },
+    {
       "title": "Ordinance on the Lease and Usufructuary Lease of Residential and Commercial Property (VMWG), SR 221.213.11, Art. 4–8, 12a, 13, 16 (German)",
       "path": "https://www.fedlex.admin.ch/eli/cc/1990/835_835_835/de#art_13"
     },
@@ -136,7 +144,7 @@
     },
     {
       "title": "FSO: CPI, total index on all bases (indexation table)",
-      "path": "https://www.bfs.admin.ch/asset/de/cc-d-05.02.08"
+      "path": "https://statistik.admin.ch/de/asset/cc-d-05.02.08"
     },
     {
       "title": "Courts of the Canton of Zurich: cost increases and rents (flat rates used by the conciliation authorities; German)",
@@ -144,7 +152,7 @@
     },
     {
       "title": "Swiss tenants’ association: leaflet on checking a rent reduction (German)",
-      "path": "https://mieterverband.ch/dam/jcr:fd452173-0c4e-468d-8150-efe0dff0b22e/2503_Merkblatt_Mietzinssenkung.pdf"
+      "path": "https://www.mieterverband.ch/site/assets/files/11219/2503_merkblatt_mietzinssenkung.pdf"
     },
     {
       "title": "FTA: circular no. 220 of 22.09.2026, cold progression adjustment and interest rates, direct federal tax 2027 (German)",
@@ -155,8 +163,12 @@
       "path": "https://www.fedlex.admin.ch/eli/cc/1993/717_717_717/de#art_1"
     },
     {
-      "title": "Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 26, 33, 33a, 163, 166 (German)",
+      "title": "Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 26, 33, 33a, 35, 163, 166 (German)",
       "path": "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_33"
+    },
+    {
+      "title": "FTA, Tax information: collection of direct taxes (November 2026), sections 3.1.2, 4.1.2, 4.4.2, 4.5.3 (German)",
+      "path": "https://www.estv2.admin.ch/stp/ds/e-bezugsverfahren-bei-direkten-steuern-de.pdf"
     },
     {
       "title": "Schuldenberatung Schweiz (Debt Advice Switzerland): statistics of its member organisations 2025 (September 2026; German)",
@@ -659,8 +671,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 12206,
-      "hash": "sha256:115c833fb5dc09ba6c1228fc361bbe85e1372e745c0d83da4adc412dc3be65ac",
+      "bytes": 12258,
+      "hash": "sha256:3541ba00cbb8532527750e993bd69695f61f2599985e2dc772206cf4705d6dd6",
       "dialect": {
         "delimiter": ",",
         "lineTerminator": "\n",
@@ -870,8 +882,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 57981,
-      "hash": "sha256:aece85f0d23d5a8ddc1cfb39437fee4d63305f37a6b0531893a01d5471383784",
+      "bytes": 96212,
+      "hash": "sha256:282d7469d43bee0d6e7b0d804296361672138661e987f137d90964914f7fac42",
       "dialect": {
         "delimiter": ",",
         "lineTerminator": "\n",
@@ -939,6 +951,14 @@
           "path": "https://www.ch.ch/en/housing/moving/notification-of-departure-and-registration/"
         },
         {
+          "title": "Road Traffic Licensing Ordinance (VZV), SR 741.51, Art. 74: report a new address within 14 days (German)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de#art_74"
+        },
+        {
+          "title": "Tax Harmonisation Act (StHG), SR 642.14, Art. 68: change of residence within Switzerland (German)",
+          "path": "https://www.fedlex.admin.ch/eli/cc/1991/1256_1256_1256/de#art_68"
+        },
+        {
           "title": "Ordinance on the Lease and Usufructuary Lease of Residential and Commercial Property (VMWG), SR 221.213.11, Art. 4–8, 12a, 13, 16 (German)",
           "path": "https://www.fedlex.admin.ch/eli/cc/1990/835_835_835/de#art_13"
         },
@@ -956,7 +976,7 @@
         },
         {
           "title": "FSO: CPI, total index on all bases (indexation table)",
-          "path": "https://www.bfs.admin.ch/asset/de/cc-d-05.02.08"
+          "path": "https://statistik.admin.ch/de/asset/cc-d-05.02.08"
         },
         {
           "title": "Courts of the Canton of Zurich: cost increases and rents (flat rates used by the conciliation authorities; German)",
@@ -964,7 +984,7 @@
         },
         {
           "title": "Swiss tenants’ association: leaflet on checking a rent reduction (German)",
-          "path": "https://mieterverband.ch/dam/jcr:fd452173-0c4e-468d-8150-efe0dff0b22e/2503_Merkblatt_Mietzinssenkung.pdf"
+          "path": "https://www.mieterverband.ch/site/assets/files/11219/2503_merkblatt_mietzinssenkung.pdf"
         },
         {
           "title": "FTA: circular no. 220 of 22.09.2026, cold progression adjustment and interest rates, direct federal tax 2027 (German)",
@@ -975,12 +995,16 @@
           "path": "https://www.fedlex.admin.ch/eli/cc/1993/717_717_717/de#art_1"
         },
         {
-          "title": "Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 26, 33, 33a, 163, 166 (German)",
+          "title": "Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 26, 33, 33a, 35, 163, 166 (German)",
           "path": "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_33"
         },
         {
           "title": "FTA: income and wealth tax calculator (federal, cantonal, communal, church; choose the language in the app)",
           "path": "https://swisstaxcalculator.estv.admin.ch/#/calculator/income-wealth-tax"
+        },
+        {
+          "title": "FTA, Tax information: collection of direct taxes (November 2026), sections 3.1.2, 4.1.2, 4.4.2, 4.5.3 (German)",
+          "path": "https://www.estv2.admin.ch/stp/ds/e-bezugsverfahren-bei-direkten-steuern-de.pdf"
         },
         {
           "title": "Schuldenberatung Schweiz (Debt Advice Switzerland): statistics of its member organisations 2025 (September 2026; German)",

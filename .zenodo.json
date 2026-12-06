@@ -1,7 +1,7 @@
 {
   "title": "Swiss household figures 2027 (Monetina)",
   "upload_type": "dataset",
-  "description": "<p>Open data from Monetina (https://monetina.ch), a free Swiss website with calculators for budget, health insurance, pillar 3a, rent and taxes. Every figure is generated from the site's own code, with its official source.</p><ul><li><strong>Health insurance premiums 2027 by canton</strong> (data/health-insurance-premiums-2027-by-canton.csv, 27 rows): Mean monthly premiums 2027 and 2026 for compulsory basic health insurance (adults from 26, young adults 19–25, children 0–18) in the 26 cantons and Switzerland, the change, and the yearly cost for a family of two adults and two children. Figures of the Federal Office of Public Health (FOPH/BAG), compiled by Monetina. Ranked by the adult premium.</li><li><strong>Pillar 3a tax saving 2026 by canton</strong> (data/pillar-3a-tax-saving-2026-by-canton.csv, 312 rows): Tax saving of a full pillar 3a payment of CHF 7,373 in all 26 cantonal capitals, for 6 gross salaries, single and married (one income). Federal, cantonal and municipal income tax without church tax, calculated with the official tax calculator of the Federal Tax Administration (ESTV), tax year 2026 (the newest tariffs available), retrieved 2026-11-27. The payment is the maximum from 2027; for payments made by 31 December 2026, which count for tax year 2026, the maximum is lower and the saving slightly smaller. Basis of the Pillar 3a tax saving by canton 2026 (Steuerersparnis Säule 3a nach Kanton 2026).</li><li><strong>Example household budgets 2027</strong> (data/example-budgets-2027.csv, 5 rows): The Example household budgets 2027 (Beispielbudgets 2027): what example households in the Swiss Plateau (Mittelland) need per month in 2027, by category, with and without rent. The amounts are Monetina’s example budgets, not a statistical survey; health insurance uses the FOPH mean premium 2027, the radio and TV fee the legal amount, and the pillar 3a line stays below the legal maximum. Taxes depend heavily on canton and commune.</li><li><strong>Deductible break-even 2027</strong> (data/deductible-break-even-2027.csv, 5 rows): The Deductible break-even 2027 (Franchise 300 oder 2'500: Grenze 2027): health costs per year above which the ordinary CHF 300 deductible is cheaper than a higher one, for adults, with the legal maximum premium discount and the co-payment of 10 % up to CHF 700 a year. Same formula as the Monetina deductible calculator: 12 × premium + deductible paid + co-payment.</li><li><strong>Tax return deadlines 2026 by canton</strong> (data/tax-return-deadlines-2026-by-canton.csv, 26 rows): Deadline for the 2026 tax return (filed in 2027) in each canton, a different date for the self-employed where stated, and how to extend it, each from the canton’s own tax administration page. Fixed calendar dates only. Re-read every year when the cantons publish the new dates (usually January–February).</li><li><strong>Health insurance premium reduction 2027 by canton</strong> (data/premium-reduction-2027-by-canton.csv, 26 rows): How to get the individual premium reduction (IPV) for 2027 in each canton (automatic, form sent by the canton, or own application) and by when, from the canton’s own official page.</li><li><strong>Swiss figures 2027</strong> (data/swiss-figures-2027.csv, 136 rows): Every legal amount and rate the Monetina calculators, guides and templates use in the 2027 edition (health insurance, radio and TV fee, pillar 3a, AHV for the self-employed, consumer credit, tenancy, rent reduction, direct federal tax), each with its official sources.</li></ul><p>Format: CSV (UTF-8, comma, point as decimal mark) with a Frictionless Data Package (datapackage.json). Method: https://monetina.ch/en/method. A calculation aid, not financial, tax or insurance advice.</p>",
+  "description": "<p>Open data from Monetina (https://monetina.ch), a free Swiss website with calculators for budget, health insurance, pillar 3a, rent and taxes. Every figure is generated from the site's own code, with its official source.</p><ul><li><strong>Health insurance premiums 2027 by canton</strong> (data/health-insurance-premiums-2027-by-canton.csv, 27 rows): Mean monthly premiums 2027 and 2026 for compulsory basic health insurance (adults from 26, young adults 19–25, children 0–18) in the 26 cantons and Switzerland, the change, and the yearly cost for a family of two adults and two children. Figures of the Federal Office of Public Health (FOPH/BAG), compiled by Monetina. Ranked by the adult premium.</li><li><strong>Pillar 3a tax saving 2026 by canton</strong> (data/pillar-3a-tax-saving-2026-by-canton.csv, 312 rows): Tax saving of a full pillar 3a payment of CHF 7,373 in all 26 cantonal capitals, for 6 gross salaries, single and married (one income). Federal, cantonal and municipal income tax without church tax, calculated with the official tax calculator of the Federal Tax Administration (ESTV), tax year 2026 (the newest tariffs available), retrieved 2026-11-27. The payment is the maximum from 2027; for payments made by 31 December 2026, which count for tax year 2026, the maximum is lower and the saving slightly smaller. Basis of the Pillar 3a tax saving by canton 2026 (Steuerersparnis Säule 3a nach Kanton 2026).</li><li><strong>Example household budgets 2027</strong> (data/example-budgets-2027.csv, 5 rows): The Example household budgets 2027 (Beispielbudgets 2027): what example households in the Swiss Plateau (Mittelland) need per month in 2027, by category, with and without rent. The amounts are Monetina’s example budgets, not a statistical survey; health insurance uses the FOPH mean premium 2027, the radio and TV fee the legal amount, and the pillar 3a line stays below the legal maximum. Taxes depend heavily on canton and commune.</li><li><strong>Deductible break-even 2027</strong> (data/deductible-break-even-2027.csv, 5 rows): The Deductible break-even 2027 (Franchise 300 oder 2'500: Grenze 2027): health costs per year above which the ordinary CHF 300 deductible is cheaper than a higher one, for adults, with the legal maximum premium discount and the co-payment of 10 % up to CHF 700 a year. Same formula as the Monetina deductible calculator: 12 × premium + deductible paid + co-payment.</li><li><strong>Tax return deadlines 2026 by canton</strong> (data/tax-return-deadlines-2026-by-canton.csv, 26 rows): Deadline for the 2026 tax return (filed in 2027) in each canton, a different date for the self-employed where stated, and how to extend it, each from the canton’s own tax administration page. Fixed calendar dates only. Re-read every year when the cantons publish the new dates (usually January–February).</li><li><strong>Health insurance premium reduction 2027 by canton</strong> (data/premium-reduction-2027-by-canton.csv, 26 rows): How to get the individual premium reduction (IPV) for 2027 in each canton (automatic, form sent by the canton, or own application) and by when, from the canton’s own official page.</li><li><strong>Swiss figures 2027</strong> (data/swiss-figures-2027.csv, 199 rows): Every legal amount and rate the Monetina calculators, guides and templates use in the 2027 edition (health insurance, radio and TV fee, pillar 3a, AHV for the self-employed, consumer credit, tenancy, rent reduction, direct federal tax), each with its official sources.</li></ul><p>Format: CSV (UTF-8, comma, point as decimal mark) with a Frictionless Data Package (datapackage.json). Method: https://monetina.ch/en/method. A calculation aid, not financial, tax or insurance advice.</p>",
   "creators": [
     {
       "name": "Bloch, Kacper",
@@ -163,6 +163,14 @@
       "relation": "isDerivedFrom"
     },
     {
+      "identifier": "https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de#art_74",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://www.fedlex.admin.ch/eli/cc/1991/1256_1256_1256/de#art_68",
+      "relation": "isDerivedFrom"
+    },
+    {
       "identifier": "https://www.fedlex.admin.ch/eli/cc/1990/835_835_835/de#art_13",
       "relation": "isDerivedFrom"
     },
@@ -179,7 +187,7 @@
       "relation": "isDerivedFrom"
     },
     {
-      "identifier": "https://www.bfs.admin.ch/asset/de/cc-d-05.02.08",
+      "identifier": "https://statistik.admin.ch/de/asset/cc-d-05.02.08",
       "relation": "isDerivedFrom"
     },
     {
@@ -187,7 +195,7 @@
       "relation": "isDerivedFrom"
     },
     {
-      "identifier": "https://mieterverband.ch/dam/jcr:fd452173-0c4e-468d-8150-efe0dff0b22e/2503_Merkblatt_Mietzinssenkung.pdf",
+      "identifier": "https://www.mieterverband.ch/site/assets/files/11219/2503_merkblatt_mietzinssenkung.pdf",
       "relation": "isDerivedFrom"
     },
     {
@@ -200,6 +208,10 @@
     },
     {
       "identifier": "https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_33",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://www.estv2.admin.ch/stp/ds/e-bezugsverfahren-bei-direkten-steuern-de.pdf",
       "relation": "isDerivedFrom"
     },
     {

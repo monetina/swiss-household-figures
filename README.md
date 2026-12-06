@@ -2,7 +2,7 @@
 
 Open data from [Monetina](https://monetina.ch), a free Swiss website with calculators for budget, health insurance, pillar 3a, rent and taxes in German, French, Italian and English. Every figure here is the one the site shows, generated from the site’s own code, with the official source it rests on.
 
-Edition 2027, version 2027, generated 2026-12-04. Licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit «Monetina (monetina.ch)». DOI [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
+Edition 2027, version 2027, generated 2026-12-06. Licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit «Monetina (monetina.ch)». DOI [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
 
 A calculation aid, not financial, tax or insurance advice.
 
@@ -28,7 +28,7 @@ Method of each figure: [Example household budgets 2027](https://monetina.ch/so-r
 | `data/deductible-break-even-2027.csv` | 5 | Deductible break-even 2027 | [monetina.ch/en/guide/changing-deductible](https://monetina.ch/en/guide/changing-deductible) |
 | `data/tax-return-deadlines-2026-by-canton.csv` | 26 | Tax return deadlines 2026 by canton | [monetina.ch/en/guide/tax-return-deadlines-cantons](https://monetina.ch/en/guide/tax-return-deadlines-cantons) |
 | `data/premium-reduction-2027-by-canton.csv` | 26 | Health insurance premium reduction 2027 by canton | [monetina.ch/en/guide/premium-reduction-deadlines-cantons](https://monetina.ch/en/guide/premium-reduction-deadlines-cantons) |
-| `data/swiss-figures-2027.csv` | 136 | Swiss figures 2027 | [monetina.ch/en/method](https://monetina.ch/en/method) |
+| `data/swiss-figures-2027.csv` | 199 | Swiss figures 2027 | [monetina.ch/en/method](https://monetina.ch/en/method) |
 | `datapackage.json` | | Frictionless Data Package: every file’s fields with type, unit and description, the licence and the sources | |
 | `CITATION.cff`, `.zenodo.json` | | Citation and archive metadata (GitHub «Cite this repository», Zenodo DOI) | |
 
@@ -73,16 +73,19 @@ How the calculators work, with every formula: [https://monetina.ch/en/method](ht
 - Code of Obligations, SR 220, tenancy Art. 257e, 264, 266c, 266l–266m (unofficial English translation): <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_266_c>
 - Register Harmonisation Act, SR 431.02, Art. 11: registration within 14 days: <https://www.fedlex.admin.ch/eli/cc/2006/619/en#art_11>
 - ch.ch: notification of departure and registration: <https://www.ch.ch/en/housing/moving/notification-of-departure-and-registration/>
+- Road Traffic Licensing Ordinance (VZV), SR 741.51, Art. 74: report a new address within 14 days (German): <https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de#art_74>
+- Tax Harmonisation Act (StHG), SR 642.14, Art. 68: change of residence within Switzerland (German): <https://www.fedlex.admin.ch/eli/cc/1991/1256_1256_1256/de#art_68>
 - Ordinance on the Lease and Usufructuary Lease of Residential and Commercial Property (VMWG), SR 221.213.11, Art. 4–8, 12a, 13, 16 (German): <https://www.fedlex.admin.ch/eli/cc/1990/835_835_835/de#art_13>
 - Code of Obligations, SR 220, Art. 257a–257b (service charges), 269–270a (abusive rents, request for a reduction) (unofficial English translation): <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_270_a>
 - FHO: mortgage reference interest rate (German): <https://www.bwo.admin.ch/de/referenzzinssatz>
 - FSO: consumer price index in November 2026 (press release of 02.12.2026): <https://statistik.admin.ch/en/news/2026-0060>
-- FSO: CPI, total index on all bases (indexation table): <https://www.bfs.admin.ch/asset/de/cc-d-05.02.08>
+- FSO: CPI, total index on all bases (indexation table): <https://statistik.admin.ch/de/asset/cc-d-05.02.08>
 - Courts of the Canton of Zurich: cost increases and rents (flat rates used by the conciliation authorities; German): <https://www.gerichte-zh.ch/de/themen/miete/mietzinsgestaltung/missbrauchskriterien/kostensteigerungen>
-- Swiss tenants’ association: leaflet on checking a rent reduction (German): <https://mieterverband.ch/dam/jcr:fd452173-0c4e-468d-8150-efe0dff0b22e/2503_Merkblatt_Mietzinssenkung.pdf>
+- Swiss tenants’ association: leaflet on checking a rent reduction (German): <https://www.mieterverband.ch/site/assets/files/11219/2503_merkblatt_mietzinssenkung.pdf>
 - FTA: circular no. 220 of 22.09.2026, cold progression adjustment and interest rates, direct federal tax 2027 (German): <https://www.estv.admin.ch/dam/de/sd-web/sqbIsYvx0tZg/2-220-D-2026-de.pdf>
 - FDF ordinance on the due date and interest for the direct federal tax, SR 642.124, Art. 1 (German): <https://www.fedlex.admin.ch/eli/cc/1993/717_717_717/de#art_1>
-- Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 26, 33, 33a, 163, 166 (German): <https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_33>
+- Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 26, 33, 33a, 35, 163, 166 (German): <https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_33>
+- FTA, Tax information: collection of direct taxes (November 2026), sections 3.1.2, 4.1.2, 4.4.2, 4.5.3 (German): <https://www.estv2.admin.ch/stp/ds/e-bezugsverfahren-bei-direkten-steuern-de.pdf>
 - Schuldenberatung Schweiz (Debt Advice Switzerland): statistics of its member organisations 2025 (September 2026; German): <https://schulden.ch/statistik/>
 - `data/tax-return-deadlines-2026-by-canton.csv` and `data/premium-reduction-2027-by-canton.csv`: the canton’s own official page, in the columns «Source URL» and «Further source URLs» of each row, with the day it was read («Checked»).
 
