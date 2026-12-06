@@ -4,6 +4,8 @@ Open data from [Monetina](https://monetina.ch), a free Swiss website with calcul
 
 Edition 2027, version 2027, generated 2026-12-06. Licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit «Monetina (monetina.ch)». DOI [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
 
+Also on Hugging Face: [monetina-ch/swiss-household-figures](https://huggingface.co/datasets/monetina-ch/swiss-household-figures).
+
 A calculation aid, not financial, tax or insurance advice.
 
 ## Main figures

@@ -35,6 +35,10 @@
       "relation": "isDocumentedBy"
     },
     {
+      "identifier": "https://huggingface.co/datasets/monetina-ch/swiss-household-figures",
+      "relation": "isIdenticalTo"
+    },
+    {
       "identifier": "https://monetina.ch/krankenkasse/praemien-2027-kantone",
       "relation": "isSupplementTo"
     },
