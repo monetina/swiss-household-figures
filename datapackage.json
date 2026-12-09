@@ -4,8 +4,8 @@
   "id": "https://doi.org/10.5281/zenodo.24828638",
   "title": "Swiss household figures 2027",
   "description": "Open data from Monetina (monetina.ch): the Example household budgets 2027, the Deductible break-even 2027, the Pillar 3a tax saving by canton 2026, health insurance premiums by canton, cantonal deadlines and the legal amounts of the 2027 edition, each with its official source. A calculation aid, not advice.",
-  "version": "2027",
-  "created": "2026-12-06T00:00:00Z",
+  "version": "2027.2",
+  "created": "2026-12-09T00:00:00Z",
   "homepage": "https://monetina.ch",
   "keywords": [
     "Switzerland",
@@ -175,6 +175,13 @@
       "path": "https://schulden.ch/statistik/"
     }
   ],
+  "provenance": {
+    "official": "As published by a public authority (federal office, canton, conciliation authority) or set by law; the source is named.",
+    "published": "As published by another named organisation that is not an authority.",
+    "derived": "Calculated by Monetina from official figures; the field description gives the formula.",
+    "estimate": "Monetina’s own example amounts (the example budgets), not a statistical survey.",
+    "illustrative": "Example inputs chosen by Monetina to show a calculation (the gross salaries and household types of the pillar 3a table)."
+  },
   "resources": [
     {
       "profile": "tabular-data-resource",
@@ -195,6 +202,12 @@
         "header": true
       },
       "homepage": "https://monetina.ch/en/health-insurance/premiums-2027-by-canton",
+      "period": "2026 and 2027",
+      "spatial": "Switzerland: the 26 cantons and the Swiss mean",
+      "provenance": [
+        "official",
+        "derived"
+      ],
       "checked": "2026-11-26",
       "sources": [
         {
@@ -217,7 +230,8 @@
           {
             "name": "Rank",
             "type": "integer",
-            "description": "Rank among the 26 cantons by the adult premium, 1 = lowest; empty for the Swiss mean."
+            "description": "Rank among the 26 cantons by the adult premium, 1 = lowest; empty for the Swiss mean.",
+            "provenance": "derived"
           },
           {
             "name": "Canton",
@@ -233,67 +247,78 @@
             "name": "Adults 2027",
             "type": "number",
             "description": "FOPH mean monthly premium 2027 for adults (26 and older), across all insurers, deductibles and models.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "official"
           },
           {
             "name": "Adults 2026",
             "type": "number",
             "description": "FOPH mean monthly premium 2026 for adults (26 and older), across all insurers, deductibles and models.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "official"
           },
           {
             "name": "Change adults CHF",
             "type": "number",
             "description": "Adults: change from 2026 to 2027 as the FOPH publishes it (worked out from unrounded premiums, so it can differ by 0.1 from the difference of the rounded columns).",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "official"
           },
           {
             "name": "Change adults %",
             "type": "number",
             "description": "Adults: change from 2026 to 2027 as the FOPH publishes it, one decimal.",
-            "unit": "percent"
+            "unit": "percent",
+            "provenance": "official"
           },
           {
             "name": "Young adults 2027",
             "type": "number",
             "description": "FOPH mean monthly premium 2027 for young adults (19 to 25), across all insurers, deductibles and models.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "official"
           },
           {
             "name": "Young adults 2026",
             "type": "number",
             "description": "FOPH mean monthly premium 2026 for young adults (19 to 25), across all insurers, deductibles and models.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "official"
           },
           {
             "name": "Children 2027",
             "type": "number",
             "description": "FOPH mean monthly premium 2027 for children (0 to 18), across all insurers, deductibles and models.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "official"
           },
           {
             "name": "Children 2026",
             "type": "number",
             "description": "FOPH mean monthly premium 2026 for children (0 to 18), across all insurers, deductibles and models.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "official"
           },
           {
             "name": "Family of 4 per year 2027",
             "type": "number",
             "description": "Premiums for two adults and two children for a year, (2 × adults + 2 × children) × 12, from the FOPH mean premiums 2027.",
-            "unit": "CHF per year"
+            "unit": "CHF per year",
+            "provenance": "derived"
           },
           {
             "name": "Family of 4 per year 2026",
             "type": "number",
             "description": "Premiums for two adults and two children for a year, (2 × adults + 2 × children) × 12, from the FOPH mean premiums 2026.",
-            "unit": "CHF per year"
+            "unit": "CHF per year",
+            "provenance": "derived"
           },
           {
             "name": "Change family CHF",
             "type": "number",
             "description": "Family of four: 2027 minus 2026.",
-            "unit": "CHF per year"
+            "unit": "CHF per year",
+            "provenance": "derived"
           }
         ],
         "primaryKey": [
@@ -323,6 +348,13 @@
         "header": true
       },
       "homepage": "https://monetina.ch/en/pillar-3a-tax-cantons",
+      "period": "tax year 2026",
+      "spatial": "Switzerland: the capitals of the 26 cantons",
+      "provenance": [
+        "official",
+        "derived",
+        "illustrative"
+      ],
       "checked": "2026-11-27",
       "sources": [
         {
@@ -364,48 +396,56 @@
           {
             "name": "Status",
             "type": "string",
-            "description": "«single», or «married, one income» (no children)."
+            "description": "«single», or «married, one income» (no children).",
+            "provenance": "illustrative"
           },
           {
             "name": "Gross salary (CHF)",
             "type": "integer",
             "description": "Gross salary of the only earner per year.",
-            "unit": "CHF per year"
+            "unit": "CHF per year",
+            "provenance": "illustrative"
           },
           {
             "name": "Pillar 3a payment (CHF)",
             "type": "integer",
             "description": "Full pillar 3a payment for employees with a pension fund: CHF 7,373 (the maximum from 2027).",
-            "unit": "CHF per year"
+            "unit": "CHF per year",
+            "provenance": "official"
           },
           {
             "name": "Tax without 3a (CHF)",
             "type": "integer",
-            "description": "Federal, cantonal and municipal income tax without the payment, tax year 2026, without church tax.",
-            "unit": "CHF per year"
+            "description": "Federal, cantonal and municipal income tax without the payment, tax year 2026, without church tax, from the Federal Tax Administration’s tax calculator.",
+            "unit": "CHF per year",
+            "provenance": "derived"
           },
           {
             "name": "Tax with 3a (CHF)",
             "type": "integer",
             "description": "The same tax with the payment deducted.",
-            "unit": "CHF per year"
+            "unit": "CHF per year",
+            "provenance": "derived"
           },
           {
             "name": "Saving (CHF)",
             "type": "integer",
             "description": "Tax without 3a minus tax with 3a.",
-            "unit": "CHF per year"
+            "unit": "CHF per year",
+            "provenance": "derived"
           },
           {
             "name": "Rate (%)",
             "type": "number",
             "description": "Saving divided by the payment.",
-            "unit": "percent"
+            "unit": "percent",
+            "provenance": "derived"
           },
           {
             "name": "Rank",
             "type": "integer",
-            "description": "Rank of the canton among the 26 for the same status and gross salary, 1 = largest saving (ties in the official order of the cantons, as on the site). Single at CHF 100,000: the Pillar 3a tax saving by canton 2026."
+            "description": "Rank of the canton among the 26 for the same status and gross salary, 1 = largest saving (ties in the official order of the cantons, as on the site). Single at CHF 100,000: the Pillar 3a tax saving by canton 2026.",
+            "provenance": "derived"
           }
         ],
         "primaryKey": [
@@ -437,6 +477,12 @@
         "header": true
       },
       "homepage": "https://monetina.ch/en/guide/cost-of-living-switzerland",
+      "period": "2027, per month",
+      "spatial": "Switzerland: the Swiss Plateau (Mittelland)",
+      "provenance": [
+        "derived",
+        "estimate"
+      ],
       "checked": "2026-11-26",
       "sources": [
         {
@@ -474,103 +520,120 @@
             "name": "Net income (CHF)",
             "type": "integer",
             "description": "Net income per month in the example.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Rent (CHF)",
             "type": "integer",
             "description": "Rent including service charges (for the student: a room in a shared flat). Per month.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Health insurance premium (CHF)",
             "type": "integer",
             "description": "Basic health insurance premiums: FOPH mean premium 2027 for Switzerland, rounded to CHF 10 per person. Per month.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "derived"
           },
           {
             "name": "Health costs reserve (CHF)",
             "type": "integer",
             "description": "Reserve for deductible and co-payment (for the retired couple also dentist and glasses). Per month.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Household and communication (CHF)",
             "type": "integer",
             "description": "Household contents and liability insurance, radio and TV fee (Serafe), electricity, internet and mobile phone. Per month.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Food (CHF)",
             "type": "integer",
             "description": "Food and household, eating out, lunch out. Per month.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Transport (CHF)",
             "type": "integer",
             "description": "Public transport, bike, car. Per month.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Children and education (CHF)",
             "type": "integer",
             "description": "Childcare, school and pocket money; for the student tuition fees and materials. Per month.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Clothes and leisure (CHF)",
             "type": "integer",
             "description": "Clothes, hairdresser, leisure, sport, holidays (reserve), gifts. Per month.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Taxes (CHF)",
             "type": "integer",
             "description": "Reserve for income and wealth taxes; depends heavily on canton and commune. Per month.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Pillar 3a (CHF)",
             "type": "integer",
             "description": "Payment into pillar 3a (below the legal maximum). Per month.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Total incl. rent (CHF)",
             "type": "integer",
             "description": "All spending including taxes and pillar 3a, per month.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Total without rent (CHF)",
             "type": "integer",
             "description": "The same without rent.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Core spending (CHF)",
             "type": "integer",
             "description": "The same without rent, taxes and pillar 3a.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Left over (CHF)",
             "type": "integer",
             "description": "Net income minus the total.",
-            "unit": "CHF per month"
+            "unit": "CHF per month",
+            "provenance": "estimate"
           },
           {
             "name": "Rent share of net income (%)",
             "type": "number",
             "description": "Rent divided by net income.",
-            "unit": "percent"
+            "unit": "percent",
+            "provenance": "estimate"
           },
           {
             "name": "Savings rate incl. pillar 3a (%)",
             "type": "number",
             "description": "What is left over plus the pillar 3a payment, divided by net income.",
-            "unit": "percent"
+            "unit": "percent",
+            "provenance": "estimate"
           }
         ],
         "primaryKey": [
@@ -600,6 +663,12 @@
         "header": true
       },
       "homepage": "https://monetina.ch/en/guide/changing-deductible",
+      "period": "2027, per year",
+      "spatial": "Switzerland (federal law, the same in every canton)",
+      "provenance": [
+        "official",
+        "derived"
+      ],
       "checked": "2026-11-26",
       "sources": [
         {
@@ -627,31 +696,36 @@
             "name": "Deductible (CHF)",
             "type": "integer",
             "description": "The higher deductible compared with the ordinary CHF 300 (adults).",
-            "unit": "CHF per year"
+            "unit": "CHF per year",
+            "provenance": "official"
           },
           {
             "name": "Extra risk (CHF)",
             "type": "integer",
             "description": "Deductible minus CHF 300.",
-            "unit": "CHF per year"
+            "unit": "CHF per year",
+            "provenance": "derived"
           },
           {
             "name": "Maximum premium discount (CHF)",
             "type": "integer",
             "description": "The legal maximum discount per year: 70 % of the extra risk (KVV Art. 95 Abs. 2bis).",
-            "unit": "CHF per year"
+            "unit": "CHF per year",
+            "provenance": "derived"
           },
           {
             "name": "Break-even health costs (CHF)",
             "type": "integer",
             "description": "Health costs per year from which the CHF 300 deductible is no dearer (first franc, rounded to CHF 10). With a smaller discount the break-even is lower. For CHF 2500: the Deductible break-even 2027.",
-            "unit": "CHF per year"
+            "unit": "CHF per year",
+            "provenance": "derived"
           },
           {
             "name": "Most it costs more (CHF)",
             "type": "integer",
             "description": "The most the higher deductible can cost more than CHF 300 in a year (very high health costs).",
-            "unit": "CHF per year"
+            "unit": "CHF per year",
+            "provenance": "derived"
           }
         ],
         "primaryKey": [
@@ -681,6 +755,13 @@
         "header": true
       },
       "homepage": "https://monetina.ch/en/guide/tax-return-deadlines-cantons",
+      "period": "tax year 2026, filed in 2027",
+      "spatial": "Switzerland: the 26 cantons",
+      "provenance": [
+        "official",
+        "derived"
+      ],
+      "checked": "2026-11-30",
       "sources": [
         {
           "title": "Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 105, 124 and 130 (German)",
@@ -713,32 +794,38 @@
           {
             "name": "Deadline",
             "type": "date",
-            "description": "Filing deadline for private individuals and employees, where the canton states a date."
+            "description": "Filing deadline for private individuals and employees, where the canton states a date.",
+            "provenance": "official"
           },
           {
             "name": "Deadline type",
             "type": "string",
-            "description": "«date»; «on the return» (the deadline is printed on the return the canton sends); «not published yet» (only the extension rule is published); «no rule» (the official page could not be read: see the source URL)."
+            "description": "«date»; «on the return» (the deadline is printed on the return the canton sends); «not published yet» (only the extension rule is published); «no rule» (the official page could not be read: see the source URL).",
+            "provenance": "derived"
           },
           {
             "name": "Deadline note",
             "type": "string",
-            "description": "Qualifier to the deadline."
+            "description": "Qualifier to the deadline.",
+            "provenance": "official"
           },
           {
             "name": "Deadline self-employed",
             "type": "date",
-            "description": "A different deadline for the self-employed, where the canton states one."
+            "description": "A different deadline for the self-employed, where the canton states one.",
+            "provenance": "official"
           },
           {
             "name": "Self-employed note",
             "type": "string",
-            "description": "Qualifier to that deadline."
+            "description": "Qualifier to that deadline.",
+            "provenance": "official"
           },
           {
             "name": "Extension",
             "type": "string",
-            "description": "How to extend the deadline, in short (English)."
+            "description": "How to extend the deadline, in short (English), as the canton’s page states it.",
+            "provenance": "official"
           },
           {
             "name": "Authority",
@@ -789,6 +876,12 @@
         "header": true
       },
       "homepage": "https://monetina.ch/en/guide/premium-reduction-deadlines-cantons",
+      "period": "premium reduction 2027",
+      "spatial": "Switzerland: the 26 cantons",
+      "provenance": [
+        "official"
+      ],
+      "checked": "2026-11-30",
       "sources": [
         {
           "title": "FOPH: premium subsidies (with the cantonal offices)",
@@ -821,27 +914,32 @@
           {
             "name": "How",
             "type": "string",
-            "description": "«auto»: automatic; «auto-some»: automatic; some groups must apply; «form»: on application; the canton writes to likely claimants; «apply»: on application."
+            "description": "«auto»: automatic; «auto-some»: automatic; some groups must apply; «form»: on application; the canton writes to likely claimants; «apply»: on application.",
+            "provenance": "official"
           },
           {
             "name": "How (text)",
             "type": "string",
-            "description": "The same in words."
+            "description": "The same in words.",
+            "provenance": "official"
           },
           {
             "name": "Deadline",
             "type": "string",
-            "description": "The application deadline, in short (English)."
+            "description": "The application deadline, in short (English).",
+            "provenance": "official"
           },
           {
             "name": "Last day",
             "type": "date",
-            "description": "The last day of that deadline, where it is a fixed date."
+            "description": "The last day of that deadline, where it is a fixed date.",
+            "provenance": "official"
           },
           {
             "name": "Rule",
             "type": "string",
-            "description": "The rule in 1–3 sentences (English), fixed calendar dates only."
+            "description": "The rule in 1–3 sentences (English), fixed calendar dates only.",
+            "provenance": "official"
           },
           {
             "name": "Authority",
@@ -882,8 +980,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 96212,
-      "hash": "sha256:282d7469d43bee0d6e7b0d804296361672138661e987f137d90964914f7fac42",
+      "bytes": 98015,
+      "hash": "sha256:bf4e174f9d6c165754a32c31d9153110aeb6861187663e6f9ba3de6ddebe7393",
       "dialect": {
         "delimiter": ",",
         "lineTerminator": "\n",
@@ -892,6 +990,12 @@
         "header": true
       },
       "homepage": "https://monetina.ch/en/method",
+      "period": "2027 edition (each row names its year)",
+      "spatial": "Switzerland (federal law; cantonal values name their canton)",
+      "provenance": [
+        "official",
+        "published"
+      ],
       "checked": "2026-11-26",
       "sources": [
         {
@@ -1068,6 +1172,11 @@
             "name": "Checked",
             "type": "date",
             "description": "The day the edition’s figures were last checked against their sources (lib/rates.mjs CHECKED)."
+          },
+          {
+            "name": "Provenance",
+            "type": "string",
+            "description": "«official» (an authority’s figure or a legal amount) or «published» (another named organisation’s figure); see «provenance» in datapackage.json."
           }
         ],
         "primaryKey": [

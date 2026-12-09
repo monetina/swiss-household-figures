@@ -2,7 +2,7 @@
 
 Open data from [Monetina](https://monetina.ch), a free Swiss website with calculators for budget, health insurance, pillar 3a, rent and taxes in German, French, Italian and English. Every figure here is the one the site shows, generated from the site’s own code, with the official source it rests on.
 
-Edition 2027, version 2027, generated 2026-12-06. Licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit «Monetina (monetina.ch)». DOI [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
+Edition 2027, version 2027.2, generated 2026-12-09. Licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit «Monetina (monetina.ch)». DOI [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
 
 Also on Hugging Face: [monetina-ch/swiss-household-figures](https://huggingface.co/datasets/monetina-ch/swiss-household-figures).
 
@@ -31,10 +31,44 @@ Method of each figure: [Example household budgets 2027](https://monetina.ch/so-r
 | `data/tax-return-deadlines-2026-by-canton.csv` | 26 | Tax return deadlines 2026 by canton | [monetina.ch/en/guide/tax-return-deadlines-cantons](https://monetina.ch/en/guide/tax-return-deadlines-cantons) |
 | `data/premium-reduction-2027-by-canton.csv` | 26 | Health insurance premium reduction 2027 by canton | [monetina.ch/en/guide/premium-reduction-deadlines-cantons](https://monetina.ch/en/guide/premium-reduction-deadlines-cantons) |
 | `data/swiss-figures-2027.csv` | 199 | Swiss figures 2027 | [monetina.ch/en/method](https://monetina.ch/en/method) |
-| `datapackage.json` | | Frictionless Data Package: every file’s fields with type, unit and description, the licence and the sources | |
+| `json/*.json` | | The same rows as JSON: one object per row, numbers as numbers, empty cells as null | |
+| `datapackage.json` | | Frictionless Data Package: every file’s fields with type, unit, provenance and description, period, check date, the licence and the sources | |
+| `examples/` | | Reading the files in Python (standard library only) and JavaScript (Node 18 or later, no packages) | |
+| `CHANGELOG.md` | | Every version with what changed | |
 | `CITATION.cff`, `.zenodo.json` | | Citation and archive metadata (GitHub «Cite this repository», Zenodo DOI) | |
 
 Format: UTF-8, comma as separator, point as decimal mark, one header row, no thousands separators. Amounts in Swiss francs (CHF), dates in ISO 8601 (YYYY-MM-DD). Units are in each field’s description in `datapackage.json`. The site also offers Excel-friendly versions of two tables (semicolon as separator): [premiums](https://monetina.ch/en/data/premiums-2027.csv) and [pillar 3a](https://monetina.ch/en/data/pillar-3a-tax-saving-2026.csv).
+
+## Provenance
+
+Each field in `datapackage.json` names where its values come from (`provenance`), and each row of the figures file in its column «Provenance»:
+
+- **official**: As published by a public authority (federal office, canton, conciliation authority) or set by law; the source is named.
+- **published**: As published by another named organisation that is not an authority.
+- **derived**: Calculated by Monetina from official figures; the field description gives the formula.
+- **estimate**: Monetina’s own example amounts (the example budgets), not a statistical survey.
+- **illustrative**: Example inputs chosen by Monetina to show a calculation (the gross salaries and household types of the pillar 3a table).
+
+| File | Period | Provenance | Checked |
+|---|---|---|---|
+| `data/health-insurance-premiums-2027-by-canton.csv` | 2026 and 2027 | official, derived | 2026-11-26 |
+| `data/pillar-3a-tax-saving-2026-by-canton.csv` | tax year 2026 | official, derived, illustrative | 2026-11-27 |
+| `data/example-budgets-2027.csv` | 2027, per month | derived, estimate | 2026-11-26 |
+| `data/deductible-break-even-2027.csv` | 2027, per year | official, derived | 2026-11-26 |
+| `data/tax-return-deadlines-2026-by-canton.csv` | tax year 2026, filed in 2027 | official, derived | 2026-11-30 (newest row; each row has its own) |
+| `data/premium-reduction-2027-by-canton.csv` | premium reduction 2027 | official | 2026-11-30 (newest row; each row has its own) |
+| `data/swiss-figures-2027.csv` | 2027 edition (each row names its year) | official, published | 2026-11-26 |
+
+## Examples
+
+In this folder (or with a web address as the first argument: the copy on monetina.ch, https://monetina.ch/daten/swiss-household-figures, or the raw files on GitHub, https://raw.githubusercontent.com/monetina/swiss-household-figures/main):
+
+```
+python3 examples/python/read_figures.py
+node examples/js/read-figures.mjs
+```
+
+Both print the same lines, among them the lowest and highest adult premium, the pillar 3a saving in Zurich and the maximum co-payment. With pandas: `pandas.read_csv("data/<file>.csv")`.
 
 ## Method
 
@@ -100,10 +134,11 @@ The figures in `data/swiss-figures-2027.csv` name their sources per row («Sourc
 - Pillar 3a: when the Federal Tax Administration’s tax calculator has the new tariffs.
 - Tax return and premium reduction deadlines: re-read every year when the cantons publish the new dates (most in January and February).
 - Corrections between editions get a new release with a version such as 2027.1. Found a mistake? Write to hallo@monetina.ch.
+- Every version and what changed: `CHANGELOG.md`. The same files, always built from the site's current figures: https://monetina.ch/daten/swiss-household-figures (described on https://monetina.ch/en/open-data).
 
 ## How to cite
 
-Kacper Bloch, Monetina (2026). *Swiss household figures 2027* (version 2027) [Data set]. https://monetina.ch. https://doi.org/10.5281/zenodo.24828638. Licence CC BY 4.0.
+Kacper Bloch, Monetina (2026). *Swiss household figures 2027* (version 2027.2) [Data set]. https://monetina.ch. https://doi.org/10.5281/zenodo.24828638. Licence CC BY 4.0.
 
 For a single figure, a line like «Source: Example household budgets 2027, monetina.ch (CC BY 4.0)» or «Quelle: Beispielbudgets 2027, monetina.ch (CC BY 4.0)» is enough. Please name the official source as well (for the premiums the Federal Office of Public Health, for the 3a figures the Federal Tax Administration).
 
