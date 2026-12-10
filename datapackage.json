@@ -4,8 +4,8 @@
   "id": "https://doi.org/10.5281/zenodo.24828638",
   "title": "Swiss household figures 2027",
   "description": "Open data from Monetina (monetina.ch): the Example household budgets 2027, the Deductible break-even 2027, the Pillar 3a tax saving by canton 2026, health insurance premiums by canton, cantonal deadlines and the legal amounts of the 2027 edition, each with its official source. A calculation aid, not advice.",
-  "version": "2027.2",
-  "created": "2026-12-09T00:00:00Z",
+  "version": "2027.3",
+  "created": "2026-12-10T00:00:00Z",
   "homepage": "https://monetina.ch",
   "keywords": [
     "Switzerland",
@@ -716,7 +716,7 @@
           {
             "name": "Break-even health costs (CHF)",
             "type": "integer",
-            "description": "Health costs per year from which the CHF 300 deductible is no dearer (first franc, rounded to CHF 10). With a smaller discount the break-even is lower. For CHF 2500: the Deductible break-even 2027.",
+            "description": "Health costs per year at which the CHF 300 deductible and the higher one cost the same, rounded to the nearest CHF 10 (exact: CHF 300 + maximum premium discount ÷ 0.9, e.g. CHF 2011.11 for CHF 2500, so the rounded value can be up to CHF 5 off). Below it the higher deductible is cheaper, above it the CHF 300 deductible. With a smaller discount the break-even is lower. For CHF 2500: the Deductible break-even 2027.",
             "unit": "CHF per year",
             "provenance": "derived"
           },
@@ -745,8 +745,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 12258,
-      "hash": "sha256:3541ba00cbb8532527750e993bd69695f61f2599985e2dc772206cf4705d6dd6",
+      "bytes": 12755,
+      "hash": "sha256:b218fdc19ca8d0892623d7e44f527b0aa58f612c97227ea068c3a68bfadc0afb",
       "dialect": {
         "delimiter": ",",
         "lineTerminator": "\n",
@@ -761,7 +761,7 @@
         "official",
         "derived"
       ],
-      "checked": "2026-11-30",
+      "checked": "2026-12-10",
       "sources": [
         {
           "title": "Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 105, 124 and 130 (German)",
@@ -866,8 +866,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 16372,
-      "hash": "sha256:611b10fba6a6b653ab0ee3b156a2505953892d21d3f57dd32a989ead1398c710",
+      "bytes": 16402,
+      "hash": "sha256:1d3eb7174d92fe3e6e724b90457acb055ba166e85d525157190a4e976004a1cf",
       "dialect": {
         "delimiter": ",",
         "lineTerminator": "\n",
@@ -881,7 +881,7 @@
       "provenance": [
         "official"
       ],
-      "checked": "2026-11-30",
+      "checked": "2026-12-10",
       "sources": [
         {
           "title": "FOPH: premium subsidies (with the cantonal offices)",
@@ -980,8 +980,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 98015,
-      "hash": "sha256:bf4e174f9d6c165754a32c31d9153110aeb6861187663e6f9ba3de6ddebe7393",
+      "bytes": 104261,
+      "hash": "sha256:b1c653b00e660d2f5a4346f05a052f7595772f6fc6f72dd9536e81d532617772",
       "dialect": {
         "delimiter": ",",
         "lineTerminator": "\n",

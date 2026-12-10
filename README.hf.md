@@ -36,7 +36,7 @@ configs:
 
 Open data from [Monetina](https://monetina.ch), a free Swiss website with calculators for budget, health insurance, pillar 3a, rent and taxes in German, French, Italian and English. Every figure here is the one the site shows, generated from the site’s own code, with the official source it rests on.
 
-Edition 2027, version 2027.2, generated 2026-12-09. Licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit «Monetina (monetina.ch)». DOI [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
+Edition 2027, version 2027.3, generated 2026-12-10. Licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit «Monetina (monetina.ch)». DOI [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
 
 Also on GitHub: [monetina/swiss-household-figures](https://github.com/monetina/swiss-household-figures), archived on Zenodo: [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
 
@@ -89,8 +89,8 @@ Each field in `datapackage.json` names where its values come from (`provenance`)
 | `data/pillar-3a-tax-saving-2026-by-canton.csv` | tax year 2026 | official, derived, illustrative | 2026-11-27 |
 | `data/example-budgets-2027.csv` | 2027, per month | derived, estimate | 2026-11-26 |
 | `data/deductible-break-even-2027.csv` | 2027, per year | official, derived | 2026-11-26 |
-| `data/tax-return-deadlines-2026-by-canton.csv` | tax year 2026, filed in 2027 | official, derived | 2026-11-30 (newest row; each row has its own) |
-| `data/premium-reduction-2027-by-canton.csv` | premium reduction 2027 | official | 2026-11-30 (newest row; each row has its own) |
+| `data/tax-return-deadlines-2026-by-canton.csv` | tax year 2026, filed in 2027 | official, derived | 2026-12-10 (newest row; each row has its own) |
+| `data/premium-reduction-2027-by-canton.csv` | premium reduction 2027 | official | 2026-12-10 (newest row; each row has its own) |
 | `data/swiss-figures-2027.csv` | 2027 edition (each row names its year) | official, published | 2026-11-26 |
 
 ## Examples
@@ -172,7 +172,7 @@ The figures in `data/swiss-figures-2027.csv` name their sources per row («Sourc
 
 ## How to cite
 
-Kacper Bloch, Monetina (2026). *Swiss household figures 2027* (version 2027.2) [Data set]. https://monetina.ch. https://doi.org/10.5281/zenodo.24828638. Licence CC BY 4.0.
+Kacper Bloch, Monetina (2026). *Swiss household figures 2027* (version 2027.3) [Data set]. https://monetina.ch. https://doi.org/10.5281/zenodo.24828638. Licence CC BY 4.0.
 
 For a single figure, a line like «Source: Example household budgets 2027, monetina.ch (CC BY 4.0)» or «Quelle: Beispielbudgets 2027, monetina.ch (CC BY 4.0)» is enough. Please name the official source as well (for the premiums the Federal Office of Public Health, for the 3a figures the Federal Tax Administration).
 

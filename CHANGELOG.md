@@ -2,6 +2,14 @@
 
 Swiss household figures (Monetina, CC BY 4.0). One edition a year, named after the year it is for; corrections between editions get a version such as 2027.1. Every release is archived on Zenodo under the DOI for all versions, [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
 
+## 2027.3 (2026-12-10)
+
+- No figure value changed.
+- Premium reduction: a last day («Last day») for Bern, Solothurn and Basel-Landschaft, whose date stood only in the rule before.
+- Tax return deadlines: the 2026 sources of Basel-Landschaft (the deadline is printed on the return or the activation letter) and Graubünden (tolerance period to 31 May 2027).
+- Swiss figures: the cantons’ interest rates on tax instalments carry the year of the rates (2026) instead of the edition’s; the late-payment interest field names the cantons without it and why.
+- Deductible break-even: the field description gives the exact formula and says the value is rounded to the nearest CHF 10.
+
 ## 2027.2 (2026-12-09)
 
 - No figure changed.
