@@ -2,6 +2,13 @@
 
 Swiss household figures (Monetina, CC BY 4.0). One edition a year, named after the year it is for; corrections between editions get a version such as 2027.1. Every release is archived on Zenodo under the DOI for all versions, [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
 
+## 2027.4 (2026-12-24)
+
+- Swiss figures: 313 instead of 199. New: the AHV old-age pension (97), the pension fund BVG (12), the AHV exemption from the reference age (1), the 30 days to contest an initial rent (1) and the consumer price index on the base December 2005 (3). The 199 figures of 2027.3 keep their values; some rows on AHV contributions and rent name one more source.
+- Tax return deadlines: a deadline for Obwalden (60 days after receiving the canton’s notice) and Appenzell Innerrhoden (30 April 2027); more precise extension rules for Lucerne, Glarus, Schaffhausen, Appenzell Ausserrhoden, Graubünden, Aargau, Ticino, Vaud, Geneva and Jura (read again in December 2026).
+- Premium reduction: Vaud starts on the first day of the month after the application (regulation in force from 1 January 2027), no longer of the second month; Fribourg names 31 January 2027, the last day for the whole year, before the final deadline of 31 August 2027; more precise deadlines and rules for most other cantons (read again in December 2026).
+- Swiss figures: every row has its own check date (the CPI and the reference rate, the AHV pension, the pension fund, the cantons’ interest rates, the mid-year change of insurer and the figures added since were read after 26 November 2026, the day every row named before).
+
 ## 2027.3 (2026-12-10)
 
 - No figure value changed.

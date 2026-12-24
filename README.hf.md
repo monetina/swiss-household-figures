@@ -36,7 +36,7 @@ configs:
 
 Open data from [Monetina](https://monetina.ch), a free Swiss website with calculators for budget, health insurance, pillar 3a, rent and taxes in German, French, Italian and English. Every figure here is the one the site shows, generated from the site’s own code, with the official source it rests on.
 
-Edition 2027, version 2027.3, generated 2026-12-10. Licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit «Monetina (monetina.ch)». DOI [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
+Edition 2027, version 2027.4, generated 2026-12-24. Licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit «Monetina (monetina.ch)». DOI [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
 
 Also on GitHub: [monetina/swiss-household-figures](https://github.com/monetina/swiss-household-figures), archived on Zenodo: [10.5281/zenodo.24828638](https://doi.org/10.5281/zenodo.24828638).
 
@@ -64,7 +64,7 @@ Method of each figure: [Example household budgets 2027](https://monetina.ch/so-r
 | `data/deductible-break-even-2027.csv` | 5 | Deductible break-even 2027 | [monetina.ch/en/guide/changing-deductible](https://monetina.ch/en/guide/changing-deductible) |
 | `data/tax-return-deadlines-2026-by-canton.csv` | 26 | Tax return deadlines 2026 by canton | [monetina.ch/en/guide/tax-return-deadlines-cantons](https://monetina.ch/en/guide/tax-return-deadlines-cantons) |
 | `data/premium-reduction-2027-by-canton.csv` | 26 | Health insurance premium reduction 2027 by canton | [monetina.ch/en/guide/premium-reduction-deadlines-cantons](https://monetina.ch/en/guide/premium-reduction-deadlines-cantons) |
-| `data/swiss-figures-2027.csv` | 199 | Swiss figures 2027 | [monetina.ch/en/method](https://monetina.ch/en/method) |
+| `data/swiss-figures-2027.csv` | 313 | Swiss figures 2027 | [monetina.ch/en/method](https://monetina.ch/en/method) |
 | `json/*.json` | | The same rows as JSON: one object per row, numbers as numbers, empty cells as null | |
 | `datapackage.json` | | Frictionless Data Package: every file’s fields with type, unit, provenance and description, period, check date, the licence and the sources | |
 | `examples/` | | Reading the files in Python (standard library only) and JavaScript (Node 18 or later, no packages) | |
@@ -89,9 +89,9 @@ Each field in `datapackage.json` names where its values come from (`provenance`)
 | `data/pillar-3a-tax-saving-2026-by-canton.csv` | tax year 2026 | official, derived, illustrative | 2026-11-27 |
 | `data/example-budgets-2027.csv` | 2027, per month | derived, estimate | 2026-11-26 |
 | `data/deductible-break-even-2027.csv` | 2027, per year | official, derived | 2026-11-26 |
-| `data/tax-return-deadlines-2026-by-canton.csv` | tax year 2026, filed in 2027 | official, derived | 2026-12-10 (newest row; each row has its own) |
-| `data/premium-reduction-2027-by-canton.csv` | premium reduction 2027 | official | 2026-12-10 (newest row; each row has its own) |
-| `data/swiss-figures-2027.csv` | 2027 edition (each row names its year) | official, published | 2026-11-26 |
+| `data/tax-return-deadlines-2026-by-canton.csv` | tax year 2026, filed in 2027 | official, derived | 2026-12-23 (newest row; each row has its own) |
+| `data/premium-reduction-2027-by-canton.csv` | premium reduction 2027 | official | 2026-12-23 (newest row; each row has its own) |
+| `data/swiss-figures-2027.csv` | 2027 edition (each row names its year) | official, published | 2026-12-14 (newest row; each row has its own) |
 
 ## Examples
 
@@ -127,36 +127,52 @@ How the calculators work, with every formula: [https://monetina.ch/en/method](ht
 - FOPH: health insurance premiums 2027 (press release of 29.09.2026 with annex of average premiums by canton; German): <https://www.bag.admin.ch/de/newnsb/BfuGvedj0OOX>
 - FOPH: average cantonal premiums 2026/2027 by age group (PDF, DE/FR/IT): <https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2026/09/29/f21880a8-516b-414a-8044-15f6e1c84c18.pdf>
 - FTA: income and wealth tax calculator (federal, cantonal, communal, church; choose the language in the app): <https://swisstaxcalculator.estv.admin.ch/#/calculator/income-wealth-tax>
-- FTA: maximum pillar 3a deductions (direct federal tax): <https://www.estv.admin.ch/de/zinssaetze-hoechstabzuege-saeule-3a-direkte-bundessteuer>
+- FTA: maximum pillar 3a deductions (direct federal tax) (German): <https://www.estv.admin.ch/de/zinssaetze-hoechstabzuege-saeule-3a-direkte-bundessteuer>
 - FSIO: maximum pillar 3a deductions for tax year 2027 (German): <https://www.bsv.admin.ch/de/newnsb/6ck3kzVxBNQ4>
 - Radio and Television Ordinance, Art. 57: household fee (German): <https://www.fedlex.admin.ch/eli/cc/2007/151/de#art_57>
 - FOPH: co-payment for persons resident in Switzerland: <https://www.bag.admin.ch/en/health-insurance-co-payment-for-persons-resident-in-switzerland>
 - FOPH: optional deductibles: <https://www.bag.admin.ch/en/health-insurance-optional-deductibles>
-- Health Insurance Ordinance, SR 832.102, Art. 93–104 (unofficial English translation): <https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/en#art_93>
+- Health Insurance Ordinance, SR 832.102, Art. 93–104 (KVV, German): <https://www.fedlex.admin.ch/eli/cc/1995/3867_3867_3867/de#art_93>
 - Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 105, 124 and 130 (German): <https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_124>
 - FOPH: premium subsidies (with the cantonal offices): <https://www.bag.admin.ch/en/health-insurance-premium-subsidies>
 - Federal Council: household fee falls step by step to CHF 300 by 2029 (19.06.2024): <https://www.admin.ch/en/nsb?id=101502>
 - FSIO: AHV/IV/EO adjustments from 1 January 2027 (press release, German): <https://www.bsv.admin.ch/de/newnsb/BqB41FVYi5FB>
 - FSIO: contribution tables for the self-employed and non-employed persons, valid from 1.1.2027 (PDF, DE/FR/IT): <https://sozialversicherungen.admin.ch/de/d/6139/download>
-- AHV Ordinance (AHVV), SR 831.101, Art. 18–21 (German): <https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/de#art_21>
+- AHV Ordinance (AHVV), SR 831.101, Art. 6quater and 18–21 (German): <https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/de#art_21>
+- FSIO: directives on the contributions of the self-employed and non-employed persons (WSN), as at 1.1.2027, para. 1154–1155, 1170 and 1180–1181 (PDF, German): <https://sozialversicherungen.admin.ch/de/d/6954/download>
 - FDJP ordinance on the maximum interest rate for consumer credit, SR 221.214.111 (German): <https://www.fedlex.admin.ch/eli/cc/2021/791/de#art_1>
-- Code of Obligations, SR 220, tenancy Art. 257e, 264, 266c, 266l–266m (unofficial English translation): <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_266_c>
+- Code of Obligations, SR 220, Art. 79 and tenancy Art. 257e, 264, 266a, 266c, 266l–266o, 270 (unofficial English translation): <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_266_c>
 - Register Harmonisation Act, SR 431.02, Art. 11: registration within 14 days: <https://www.fedlex.admin.ch/eli/cc/2006/619/en#art_11>
 - ch.ch: notification of departure and registration: <https://www.ch.ch/en/housing/moving/notification-of-departure-and-registration/>
-- Road Traffic Licensing Ordinance (VZV), SR 741.51, Art. 74: report a new address within 14 days (German): <https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de#art_74>
-- Tax Harmonisation Act (StHG), SR 642.14, Art. 68: change of residence within Switzerland (German): <https://www.fedlex.admin.ch/eli/cc/1991/1256_1256_1256/de#art_68>
+- Road Traffic Licensing Ordinance (VZV), SR 741.51, Art. 26 and 74: report a new address within 14 days (German): <https://www.fedlex.admin.ch/eli/cc/1976/2423_2423_2423/de#art_74>
+- Tax Harmonisation Act (StHG), SR 642.14, Art. 4b: change of tax liability (German): <https://www.fedlex.admin.ch/eli/cc/1991/1256_1256_1256/de#art_4_b>
 - Ordinance on the Lease and Usufructuary Lease of Residential and Commercial Property (VMWG), SR 221.213.11, Art. 4–8, 12a, 13, 16 (German): <https://www.fedlex.admin.ch/eli/cc/1990/835_835_835/de#art_13>
 - Code of Obligations, SR 220, Art. 257a–257b (service charges), 269–270a (abusive rents, request for a reduction) (unofficial English translation): <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_270_a>
-- FHO: mortgage reference interest rate (German): <https://www.bwo.admin.ch/de/referenzzinssatz>
+- FOH: mortgage reference interest rate (German): <https://www.bwo.admin.ch/de/referenzzinssatz>
 - FSO: consumer price index in November 2026 (press release of 02.12.2026): <https://statistik.admin.ch/en/news/2026-0060>
 - FSO: CPI, total index on all bases (indexation table): <https://statistik.admin.ch/de/asset/cc-d-05.02.08>
 - Courts of the Canton of Zurich: cost increases and rents (flat rates used by the conciliation authorities; German): <https://www.gerichte-zh.ch/de/themen/miete/mietzinsgestaltung/missbrauchskriterien/kostensteigerungen>
 - Swiss tenants’ association: leaflet on checking a rent reduction (German): <https://www.mieterverband.ch/site/assets/files/11219/2503_merkblatt_mietzinssenkung.pdf>
 - FTA: circular no. 220 of 22.09.2026, cold progression adjustment and interest rates, direct federal tax 2027 (German): <https://www.estv.admin.ch/dam/de/sd-web/sqbIsYvx0tZg/2-220-D-2026-de.pdf>
-- FDF ordinance on the due date and interest for the direct federal tax, SR 642.124, Art. 1 (German): <https://www.fedlex.admin.ch/eli/cc/1993/717_717_717/de#art_1>
-- Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 26, 33, 33a, 35, 163, 166 (German): <https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_33>
+- FDF ordinance on the due date and interest for the direct federal tax, SR 642.124, Art. 1 and 3 (German): <https://www.fedlex.admin.ch/eli/cc/1993/717_717_717/de#art_1>
+- Federal Act on Direct Federal Taxation (DBG), SR 642.11, Art. 26, 33, 33a, 35, 163, 164, 166 (German): <https://www.fedlex.admin.ch/eli/cc/1991/1184_1184_1184/de#art_33>
 - FTA, Tax information: collection of direct taxes (November 2026), sections 3.1.2, 4.1.2, 4.4.2, 4.5.3 (German): <https://www.estv2.admin.ch/stp/ds/e-bezugsverfahren-bei-direkten-steuern-de.pdf>
 - Schuldenberatung Schweiz (Debt Advice Switzerland): statistics of its member organisations 2025 (September 2026; German): <https://schulden.ch/statistik/>
+- FSIO: amounts valid from 1 January 2027 (overview of 02.10.2026, PDF, German): <https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2026/10/01/d5ae6485-584b-4504-88f3-1c97761a8cb3.pdf>
+- FSIO: monthly full pensions, scale 44, valid from 1 January 2027 (PDF, German): <https://sozialversicherungen.admin.ch/de/d/6462/download>
+- Federal Act on Old-Age and Survivors’ Insurance (AHVG), SR 831.10, Art. 21, 29bis–29ter, 34, 35, 38–40 (German): <https://www.fedlex.admin.ch/eli/cc/63/837_843_843/de#art_35>
+- AHV Ordinance (AHVV), SR 831.101, Art. 53quater, 55ter–55quater, 56bis: AHV 21 supplement, deferral and early drawing (German): <https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/de#art_56_bis>
+- AHVG, SR 831.10, Art. 34bis and 40c, transitional provisions of the amendment of 17.12.2021 (AHV 21): women of the transition generation (German): <https://www.fedlex.admin.ch/eli/cc/63/837_843_843/de#art_34_bis>
+- FSIO: circular on the transitional law of AHV 21 (KS-R AHV 21), as at 1.1.2027, annex 3 (PDF, German): <https://sozialversicherungen.admin.ch/de/d/20135/download>
+- AHV Ordinance (AHVV), SR 831.101, Art. 28, 28bis and 118: contributions of non-employed persons (German): <https://www.fedlex.admin.ch/eli/cc/63/1185_1183_1185/de#art_28>
+- Federal Act on Old-Age and Survivors’ Insurance (AHVG), SR 831.10, Art. 3 para. 3, 10 and 16: non-employed spouses, non-employed persons, five years for back payments (German): <https://www.fedlex.admin.ch/eli/cc/63/837_843_843/de#art_16>
+- FSIO: insurance and contribution gaps in the AHV (German): <https://www.bsv.admin.ch/de/versicherungs-und-beitragsluecken-in-der-ahv>
+- Leaflet 3.04: flexible pension (as of 1 January 2026, PDF): <https://www.ahv-iv.ch/p/3.04.e>
+- Occupational Pensions Ordinance (BVV 2), SR 831.441.1, Art. 1i, 5, 12, 13, 60a, 60b and 60d (German): <https://www.fedlex.admin.ch/eli/cc/1984/543_543_543/de#art_12>
+- Federal Council: minimum interest rate in occupational pensions raised to 2 % (04.11.2026, German): <https://www.admin.ch/de/newnsb/8DF8zxcfvu7l>
+- Occupational Pensions Act (BVG), SR 831.40, Art. 13–15, 37, 37a, 79b, 79c and 86b (German): <https://www.fedlex.admin.ch/eli/cc/1983/797_797_797/de#art_79_b>
+- FSIO: key figures of occupational pensions 2026 and 2027 (PDF, German): <https://www.bsv.admin.ch/dam/de/sd-web/GZplHByBJoFc/Internet_Masszahlenarticles_26_27_d.pdf>
+- Occupational Pensions Act (BVG), SR 831.40, Art. 2, 7, 8, 16, 33a, 46 and 66 (German): <https://www.fedlex.admin.ch/eli/cc/1983/797_797_797/de#art_16>
 - `data/tax-return-deadlines-2026-by-canton.csv` and `data/premium-reduction-2027-by-canton.csv`: the canton’s own official page, in the columns «Source URL» and «Further source URLs» of each row, with the day it was read («Checked»).
 
 The figures in `data/swiss-figures-2027.csv` name their sources per row («Source keys», «Source URLs»).
@@ -172,7 +188,7 @@ The figures in `data/swiss-figures-2027.csv` name their sources per row («Sourc
 
 ## How to cite
 
-Kacper Bloch, Monetina (2026). *Swiss household figures 2027* (version 2027.3) [Data set]. https://monetina.ch. https://doi.org/10.5281/zenodo.24828638. Licence CC BY 4.0.
+Kacper Bloch, Monetina (2026). *Swiss household figures 2027* (version 2027.4) [Data set]. https://monetina.ch. https://doi.org/10.5281/zenodo.24828638. Licence CC BY 4.0.
 
 For a single figure, a line like «Source: Example household budgets 2027, monetina.ch (CC BY 4.0)» or «Quelle: Beispielbudgets 2027, monetina.ch (CC BY 4.0)» is enough. Please name the official source as well (for the premiums the Federal Office of Public Health, for the 3a figures the Federal Tax Administration).
 
